@@ -3,554 +3,424 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services | Metova — AI Development & Custom Software</title>
-<meta name="description" content="From AI product development to custom software engineering, UX/UI design, and nearshore talent — Metova delivers end-to-end digital solutions for enterprises and startups.">
-<meta name="keywords" content="AI product development, custom software engineering, UX UI design services, fintech development, IoT solutions, nearshore development team">
-<link rel="canonical" href="https://metova.com/services">
+<title>Services | Metova — Design, Code, Test, Resolve</title>
+<meta name="description" content="Metova's end-to-end engineering services: UX/UI design, custom software engineering, QA & testing, IoT & mobile, legacy modernization.">
+<link rel="canonical" href="https://metova.com/services.html">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Services | Metova — AI Development & Custom Software">
-<meta property="og:description" content="End-to-end digital product engineering. AI, custom software, UX/UI design, and nearshore talent solutions.">
-<meta property="og:url" content="https://metova.com/services">
-<meta property="og:site_name" content="Metova">
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Services | Metova — AI Development & Custom Software">
-<meta name="twitter:description" content="End-to-end digital product engineering. AI, custom software, UX/UI design, and nearshore talent solutions.">
-
-<!-- Fonts -->
+<meta property="og:title" content="Services | Metova">
+<meta property="og:description" content="Design → Code → Test → Resolve. Our end-to-end ecosystem with 40% reduction in time-to-market.">
+<meta property="og:url" content="https://metova.com/services.html">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 
-<!-- Tailwind -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = {
   theme: {
     extend: {
       colors: {
-        brand: { green: '#8BAD41', lime: '#BAEB42', navy: '#001A33', surface: '#111111', bg: '#0F0F0F', muted: '#B0B1B5', dimmed: '#96979C' },
-        g: { 100:'#F3F8E8',200:'#D9EBA5',300:'#C5DC72',400:'#BAEB42',500:'#8BAD41',600:'#6E8C30',700:'#526921',800:'#374716',900:'#1C240B' },
-        n: { 100:'#E0EAF5',200:'#A3C0D9',300:'#5C8DB5',400:'#1A4D7A',500:'#001A33',600:'#001428',700:'#000E1C',800:'#000810',900:'#000204' }
+        lime: '#baeb42',
+        olive: '#6e8f12',
+        paper: '#f8f8f8',
+        ink: '#0a0a0a',
+        darkbg: '#2e2e2e',
+        softgreen: '#f0f9e6',
+        pastelgreen: '#eaf6d3'
       },
-      fontFamily: { brand: ['"Geist"', 'sans-serif'] },
-      letterSpacing: { display: '-0.03em', heading: '-0.02em', label: '0.04em' },
-      lineHeight: { body: '1.75' },
-      borderRadius: { card: '16px' }
+      fontFamily: { brand: ['"Geist"', 'system-ui', 'sans-serif'] },
+      letterSpacing: { hero: '-0.0375em' }
     }
   }
 }
 </script>
-
-<!-- JSON-LD: Service -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "provider": {
-    "@type": "Organization",
-    "name": "Metova",
-    "url": "https://metova.com"
-  },
-  "serviceType": ["AI Product Development", "Custom Software Engineering", "UX/UI Design", "FinTech Development", "IoT Solutions", "Nearshore Talent"],
-  "areaServed": "Worldwide",
-  "description": "End-to-end digital product engineering services including AI development, custom software, UX/UI design, and nearshore talent solutions."
-}
-</script>
-
-<link rel="stylesheet" href="styles.css">
+<style>
+  html, body { font-family: 'Geist', system-ui, sans-serif; background: #f8f8f8; }
+  .container-1280 { max-width: 1280px; margin-inline: auto; }
+  .hero-mockup {
+    background-image:
+      linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+      url('https://www.figma.com/api/mcp/asset/023d9d6a-cc06-46a7-a95b-8993ee8dc208');
+    background-size: cover;
+    background-position: center;
+  }
+  .section4-mockup {
+    background-image:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('https://www.figma.com/api/mcp/asset/023d9d6a-cc06-46a7-a95b-8993ee8dc208');
+    background-size: cover;
+    background-position: center;
+  }
+  .section1-mockup {
+    background: radial-gradient(circle at 30% 40%, #8cd5fe 0%, #b5b5ff 60%, #e8affe 100%);
+  }
+  .nav-link { transition: color 200ms ease; }
+  .nav-link:hover { color: #baeb42; }
+  .btn-hover-primary { transition: background-color 200ms ease; }
+  .btn-hover-primary:hover { background-color: #1a1a1a; }
+  .btn-hover-light { transition: background-color 200ms ease; }
+  .btn-hover-light:hover { background-color: #e6e6e6; }
+  .service-card { border: 1px solid rgba(0,0,0,0.08); border-radius: 8px; transition: border-color 200ms ease; }
+  .service-card:hover { border-color: rgba(0,0,0,0.2); }
+  .icon-badge { width: 56px; height: 56px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; background: rgba(186,235,66,0.15); color: #6e8f12; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
 </head>
+<body class="bg-paper text-ink antialiased">
 
-<body class="bg-brand-bg font-brand text-white antialiased overflow-x-hidden">
+  <!-- NOISE -->
+  <div class="noise-layer" aria-hidden="true"></div>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- NAVIGATION                                              -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<nav id="navbar" class="fixed top-0 left-0 right-0 z-50" style="transition:transform 0.35s cubic-bezier(0.25,0.46,0.45,0.94);">
-  <div class="max-w-[1320px] mx-auto px-6 lg:px-8 flex items-center h-20" style="position:relative;">
-    <!-- Logo -->
-    <div class="flex-1 flex items-center">
-      <a href="/" class="flex-shrink-0" aria-label="Metova Home">
-        <img src="brand_assets/Metova_Logo_Dark.png" alt="Metova" class="h-8 lg:h-9">
+  <!-- NAV -->
+  <nav data-nav-root class="absolute top-0 left-0 right-0 z-50">
+    <div class="container-1280 flex items-center gap-4 sm:gap-8 px-5 md:px-10 py-5">
+      <a href="/index.html" class="flex-1 flex items-center" aria-label="Metova home">
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
+      </a>
+      <ul class="nav-desktop items-center gap-5 text-paper text-base">
+        <li><a href="/ai-accelerated-delivery.html" class="nav-link">AI-Accelerated Delivery&trade;</a></li>
+        <li><a href="/services.html" class="text-lime border-b border-lime pb-1">Services</a></li>
+        <li><a href="/work.html" class="nav-link">Case studies</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/insights.html" class="nav-link">Insights</a></li>
+      </ul>
+      <div class="flex-1 flex justify-end items-center gap-2">
+        <a href="/contact.html" class="nav-desktop btn-hover-light items-center gap-2.5 bg-white text-black rounded-md px-4 py-2.5 text-[16px] xl:text-[18px] cursor-pointer">
+          Schedule a Speed Audit
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <button type="button" class="hamburger nav-mobile-btn" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" data-mobile-nav aria-hidden="true">
+    <div class="mobile-menu-header">
+      <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 w-auto" />
+      <button type="button" class="hamburger" aria-label="Close menu" data-mobile-nav-close>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="/ai-accelerated-delivery.html">AI-Accelerated Delivery&trade;</a>
+      <a href="/services.html">Services</a>
+      <a href="/work.html">Case studies</a>
+      <a href="/about.html">About</a>
+      <a href="/insights.html">Insights</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="/contact.html" class="mobile-menu-cta">
+        Schedule a Speed Audit
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
     </div>
-    <!-- Desktop Nav Pill — absolutely centered -->
-    <div class="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full nav-pill" style="position:absolute; left:50%; transform:translateX(-50%);">
-      <a href="/services" class="nav-pill-link active px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Services</a>
-      <a href="/work" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Work</a>
-      <a href="/about" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">About</a>
-      <a href="/insights" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Insights</a>
-      <a href="/contact" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section aria-label="Services overview" class="relative hero-mockup overflow-hidden">
+    <div class="container-1280 relative flex flex-col lg:flex-row gap-10 lg:gap-12 items-start px-5 md:px-10 pt-32 md:pt-40 pb-12">
+      <div class="flex-1 flex flex-col gap-8 md:gap-12">
+        <p class="mono-label text-lime reveal reveal-1">// sequence / 04 phases</p>
+        <div class="flex flex-wrap items-center gap-x-3 sm:gap-x-5 gap-y-3 md:gap-y-4 text-paper hero-xl tracking-hero">
+          <span class="reveal reveal-2">Design</span>
+          <svg class="reveal reveal-2 w-[32px] h-[32px] sm:w-[44px] sm:h-[44px] lg:w-[53px] lg:h-[53px]" viewBox="0 0 24 24" fill="none" stroke="#baeb42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <span class="reveal reveal-3">Code</span>
+          <svg class="reveal reveal-3 w-[32px] h-[32px] sm:w-[44px] sm:h-[44px] lg:w-[53px] lg:h-[53px]" viewBox="0 0 24 24" fill="none" stroke="#baeb42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <span class="reveal reveal-4">Test</span>
+          <svg class="reveal reveal-4 w-[32px] h-[32px] sm:w-[44px] sm:h-[44px] lg:w-[53px] lg:h-[53px]" viewBox="0 0 24 24" fill="none" stroke="#baeb42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <span class="reveal reveal-5 italic">Resolve</span>
+        </div>
+        <p class="text-paper text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3] max-w-[597px] reveal reveal-5">
+          Our end-to-end ecosystem leverages AI-Accelerated Delivery&trade; to bypass traditional friction points, ensuring your product moves from architecture to resolution with engineering precision.
+        </p>
+      </div>
+      <div class="w-full lg:w-[292px] bg-white/[0.08] rounded-lg p-6 md:p-10 flex flex-col gap-2 reveal reveal-5">
+        <p class="mono-label text-olive">// efficiency_metric</p>
+        <p class="stat-num text-lime text-[40px] md:text-[56px] lg:text-[64px] leading-none">40% <span class="text-paper">Reduction</span></p>
+        <p class="text-paper/70 text-[14px] md:text-[16px] leading-[1.3]">In time-to-market using our resolved sequence.</p>
+      </div>
     </div>
-    <!-- CTA -->
-    <div class="flex-1 flex items-center justify-end">
-      <a href="/contact" class="hidden lg:inline-flex btn-lime items-center gap-2 px-6 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none; padding-top:16px; padding-bottom:16px;">
-        Start a project
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-      </a>
+  </section>
+
+  <!-- PROOF STRIP -->
+  <section aria-label="Sequence steps" class="bg-black">
+    <div class="container-1280 flex flex-wrap items-center justify-center gap-4 md:gap-10 px-5 md:px-10 py-5 mono text-paper/80 text-[12px] md:text-[14px] uppercase tracking-[0.14em]">
+      <div class="flex items-center gap-2"><span class="text-lime">01.</span><span>DESIGN</span></div>
+      <span class="h-5 w-px bg-white/20" aria-hidden="true"></span>
+      <div class="flex items-center gap-2"><span class="text-lime">02.</span><span>CODE</span></div>
+      <span class="h-5 w-px bg-white/20" aria-hidden="true"></span>
+      <div class="flex items-center gap-2"><span class="text-lime">03.</span><span>TEST</span></div>
+      <span class="h-5 w-px bg-white/20" aria-hidden="true"></span>
+      <div class="flex items-center gap-2"><span class="text-lime">04.</span><span>RESOLVE</span></div>
     </div>
-    <!-- Mobile Menu Button -->
-    <button id="menu-btn" class="lg:hidden flex flex-col gap-1.5 p-2 cursor-pointer" aria-label="Open menu">
-      <span class="block w-6 h-0.5 bg-white transition-transform duration-200" id="bar1"></span>
-      <span class="block w-6 h-0.5 bg-white transition-opacity duration-200" id="bar2"></span>
-      <span class="block w-6 h-0.5 bg-white transition-transform duration-200" id="bar3"></span>
-    </button>
-  </div>
-  <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="lg:hidden fixed inset-0 top-20 bg-brand-bg/98 backdrop-blur-xl -translate-x-full transition-transform duration-300 z-40">
-    <div class="flex flex-col items-center justify-center gap-8 pt-16">
-      <a href="/services" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">Services</a>
-      <a href="/work" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">Work</a>
-      <a href="/about" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">About</a>
-      <a href="/insights" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">Insights</a>
-      <a href="/contact" class="nav-cta mt-4 inline-flex items-center gap-2 px-8 py-4 rounded-full text-base font-semibold cursor-pointer text-white border border-white/[0.15]" onclick="closeMobile()">Start a project</a>
+  </section>
+
+  <!-- SECTION 1: DESIGN -->
+  <section id="design" aria-label="UX/UI Design" class="bg-white">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="section1-mockup rounded-lg min-h-[400px] flex items-center justify-center p-10 order-2 lg:order-1">
+        <div class="bg-white rounded-lg p-8 shadow-[0_25px_50px_rgba(0,0,0,0.15)] max-w-xs text-center">
+          <div class="icon-badge mx-auto mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg>
+          </div>
+          <p class="text-black text-[20px] leading-[1.25] font-medium">AI-Enhanced Prototyping</p>
+          <p class="text-black/50 text-[14px] leading-[1.3] mt-1">Figma-native generative layouts</p>
+        </div>
+      </div>
+      <div class="flex flex-col gap-5 order-1 lg:order-2">
+        <p class="mono-label text-olive">// sequence_start_01</p>
+        <h2 class="text-black hero-md">UX/UI Design &amp; <span class="italic">Prototyping</span></h2>
+        <p class="text-black/50 text-[20px] leading-[1.2]">
+          We don't just draw screens; we engineer interactions. Our design phase uses AI-driven persona mapping to predict user friction before a single line of code is written.
+        </p>
+        <ul class="flex flex-col gap-6 mt-4">
+          <li class="flex items-start gap-4">
+            <span class="icon-badge shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+            </span>
+            <div>
+              <p class="text-black text-[20px] leading-[1.2] font-medium">AI-Accelerated Information Architecture</p>
+              <p class="text-black/50 text-[16px] leading-[1.3] mt-1">Semantic analysis of user flows to minimize cognitive load.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="icon-badge shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
+            </span>
+            <div>
+              <p class="text-black text-[20px] leading-[1.2] font-medium">High-Fidelity Interaction Blueprints</p>
+              <p class="text-black/50 text-[16px] leading-[1.3] mt-1">Pixel-perfect specifications ready for instant hand-off.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
     </div>
-  </div>
-</nav>
-<!-- active pill style scoped to services page -->
-<style>.nav-pill-link.active{color:#fff;background:rgba(139,173,65,0.12);}</style>
+  </section>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 1: HERO                                         -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="relative pt-32 lg:pt-44 overflow-hidden" style="min-height:60vh;">
-  <!-- Background grid -->
-  <canvas id="svc-hero-grid" class="absolute inset-0 pointer-events-none" style="z-index:0; width:100%; height:100%;"></canvas>
-  <!-- Radial glow -->
-  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse 60% 50% at 50% 30%, rgba(139,173,65,0.06) 0%, transparent 70%);"></div>
-
-  <div class="relative z-10 max-w-[1320px] mx-auto px-6 lg:px-8">
-
-
-    <!-- Headline -->
-    <h1 class="hero-anim-2 text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-display max-w-4xl mb-6">
-      Your Direct Line to<br>
-      <span class="text-brand-lime">The Best Talent</span>
-    </h1>
-
-    <!-- Subtitle -->
-    <p class="hero-anim-3 text-lg lg:text-xl text-brand-muted max-w-2xl leading-body mb-12">
-      From strategy to deployment, we bring 18 years of product expertise to every engagement. No gatekeepers, no layers — just the talent your product needs.
-    </p>
-
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 2: SERVICES — Editorial rows (text left, image right) -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="relative pb-20 lg:pb-32">
-  <div class="relative z-10 max-w-[1320px] mx-auto px-6 lg:px-8">
-
-    <!-- Service Detail 1: AI Product Development -->
-    <article class="svc-detail fade-up grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center py-16 lg:py-24" style="border-top:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <span class="text-brand-lime font-normal text-lg mb-4 block" style="letter-spacing:0.02em;">(01)</span>
-        <h3 class="text-2xl sm:text-3xl lg:text-[40px] font-bold text-white tracking-heading mb-5" style="line-height:1.1;">AI Product Development</h3>
-        <p class="text-brand-muted leading-body mb-8 max-w-lg">
-          We're the team you bring in when AI needs to actually ship — not sit in a pitch deck. From intelligent automation to computer vision and LLM integration, we build AI products that solve real business problems and scale in production.
+  <!-- SECTION 2: CUSTOM SOFTWARE (Soft Green) -->
+  <section id="code" aria-label="Custom Software Engineering" class="bg-softgreen">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-[460px_1fr] gap-10 lg:gap-20 items-start px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col gap-5 lg:sticky lg:top-24">
+        <p class="mono-label text-olive">// development_node_02</p>
+        <h2 class="text-black hero-md">Custom Software <span class="italic">Engineering</span></h2>
+        <p class="text-black/60 text-[20px] leading-[1.2]">
+          Our "Code" phase is where acceleration manifests. Using automated CI/CD pipelines and AI-assisted code generation, we build scalable architectures at unprecedented speeds.
         </p>
-        <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mb-8">
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>LLM & NLP Integration</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Computer Vision</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Predictive Analytics</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>AI-Powered Automation</li>
-        </ul>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/services/ai-product-development" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/contact" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-            Start a project
-          </a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <article class="service-card bg-white p-8 flex flex-col gap-6">
+          <span class="icon-badge">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[24px] leading-[1.2] font-medium">Cloud-Native Delivery</h3>
+            <p class="text-black/60 text-[16px] leading-[1.4] mt-2">Leveraging AWS/Azure ecosystems for rapid global deployment.</p>
+          </div>
+        </article>
+        <article class="service-card bg-white p-8 flex flex-col gap-6">
+          <span class="icon-badge">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="7" height="7"/><rect x="15" y="2" width="7" height="7"/><rect x="15" y="15" width="7" height="7"/><rect x="2" y="15" width="7" height="7"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[24px] leading-[1.2] font-medium">Microservices Architecture</h3>
+            <p class="text-black/60 text-[16px] leading-[1.4] mt-2">Decoupled systems for maximum scalability and fail-safe reliability.</p>
+          </div>
+        </article>
+        <article class="service-card bg-white p-8 flex flex-col gap-6">
+          <span class="icon-badge">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[24px] leading-[1.2] font-medium">Data-First Engineering</h3>
+            <p class="text-black/60 text-[16px] leading-[1.4] mt-2">Optimizing for high-concurrency environments and real-time processing.</p>
+          </div>
+        </article>
+        <article class="service-card bg-white p-8 flex flex-col gap-6">
+          <span class="icon-badge">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[24px] leading-[1.2] font-medium">Hardened Security</h3>
+            <p class="text-black/60 text-[16px] leading-[1.4] mt-2">Security-by-design principles baked into every individual module.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: QA & TESTING -->
+  <section id="test" aria-label="QA &amp; Testing" class="bg-white">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-start px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col gap-8">
+        <div class="flex flex-col gap-5">
+          <p class="mono-label text-olive">// validation_phase_03</p>
+          <h2 class="text-black hero-md">QA &amp; <span class="italic">Testing</span> Services</h2>
+          <p class="text-black/50 text-[20px] leading-[1.2]">
+            Our Validation phase replaces brittle test suites with adaptive AI agents that evolve alongside your product, catching regressions before they ship.
+          </p>
+        </div>
+        <div class="flex gap-16">
+          <div>
+            <p class="text-black text-[40px] leading-none">99%</p>
+            <p class="text-black/50 text-[16px] leading-[1.2] mt-2">Uptime Accuracy</p>
+          </div>
+          <div>
+            <p class="text-black text-[40px] leading-none">0.1s</p>
+            <p class="text-black/50 text-[16px] leading-[1.2] mt-2">Response Latency</p>
+          </div>
         </div>
       </div>
-      <div class="relative overflow-hidden rounded-2xl" style="aspect-ratio:4/3;">
-        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop&q=80" alt="AI Product Development" class="w-full h-full object-cover" style="transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);" onmouseenter="this.style.transform='scale(1.04)'" onmouseleave="this.style.transform='scale(1)'">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
-        <div class="absolute inset-0 pointer-events-none" style="mix-blend-mode:multiply; background:rgba(139,173,65,0.08);"></div>
+      <div class="flex flex-col gap-3">
+        <article class="service-card bg-white p-6 flex items-start gap-6">
+          <span class="icon-badge shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9"/><polyline points="3 3 3 9 9 9"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[20px] leading-[1.2] font-medium">Automated Regression</h3>
+            <p class="text-black/50 text-[16px] leading-[1.3] mt-1">Continuous testing integrated into our AI pipeline.</p>
+          </div>
+        </article>
+        <article class="service-card bg-white p-6 flex items-start gap-6">
+          <span class="icon-badge shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 12 8 12 11 3 13 21 16 12 22 12"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[20px] leading-[1.2] font-medium">Load &amp; Performance</h3>
+            <p class="text-black/50 text-[16px] leading-[1.3] mt-1">Stress testing systems to identify absolute stack limits.</p>
+          </div>
+        </article>
+        <article class="service-card bg-white p-6 flex items-start gap-6">
+          <span class="icon-badge shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <div>
+            <h3 class="text-black text-[20px] leading-[1.2] font-medium">Penetration Testing</h3>
+            <p class="text-black/50 text-[16px] leading-[1.3] mt-1">Simulating attacks to ensure iron-clad data protection.</p>
+          </div>
+        </article>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <!-- Service Detail 2: Custom Software Engineering -->
-    <article class="svc-detail fade-up grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center py-16 lg:py-24" style="border-top:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <span class="text-brand-lime font-normal text-lg mb-4 block" style="letter-spacing:0.02em;">(02)</span>
-        <h3 class="text-2xl sm:text-3xl lg:text-[40px] font-bold text-white tracking-heading mb-5" style="line-height:1.1;">Custom Software Engineering</h3>
-        <p class="text-brand-muted leading-body mb-8 max-w-lg">
-          Full-stack development from concept to production. We architect systems designed for scale, security, and long-term maintainability — because the code you ship today is the foundation you'll build on for years.
+  <!-- SECTION 4: IoT & MOBILE -->
+  <section aria-label="IoT &amp; Mobile" class="bg-darkbg">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-[760px_1fr] gap-10 items-start px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="section4-mockup rounded-lg min-h-[320px] md:min-h-[468px] flex flex-col justify-end p-6 md:p-10">
+        <p class="mono-label text-lime mb-3">// delivery_channel</p>
+        <h2 class="text-paper hero-md">IoT &amp; Mobile <span class="italic">Systems</span></h2>
+      </div>
+      <div class="flex flex-col gap-5">
+        <article class="service-card bg-white/[0.06] border-white/10 p-8 flex items-start gap-6 hover:border-lime/40">
+          <span class="icon-badge shrink-0 bg-lime/20">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#baeb42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </span>
+          <div>
+            <h3 class="text-paper text-[22px] leading-[1.2] font-medium">Native &amp; Hybrid</h3>
+            <p class="text-paper/60 text-[16px] leading-[1.3] mt-1">iOS, Android, and cross-platform solutions with native-grade performance.</p>
+          </div>
+        </article>
+        <article class="service-card bg-white/[0.06] border-white/10 p-8 flex items-start gap-6 hover:border-lime/40">
+          <span class="icon-badge shrink-0 bg-lime/20">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#baeb42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><circle cx="12" cy="12" r="4"/><path d="M2 12a10 10 0 0 1 20 0"/></svg>
+          </span>
+          <div>
+            <h3 class="text-paper text-[22px] leading-[1.2] font-medium">Edge Integration</h3>
+            <p class="text-paper/60 text-[16px] leading-[1.3] mt-1">Managing massive data streams with zero-lag edge processing.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: LEGACY MODERNIZATION -->
+  <section id="resolve" aria-label="Legacy Modernization" class="bg-pastelgreen">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-start px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col gap-5 lg:sticky lg:top-24">
+        <p class="mono-label text-olive">// resolution_phase_04</p>
+        <h2 class="text-black hero-md">Legacy <span class="italic">Modernization</span></h2>
+        <p class="text-black/60 text-[20px] leading-[1.2]">
+          The ultimate "Resolve" step. We transform monolithic, aging systems into agile, cloud-native powerhouses without disruption.
         </p>
-        <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mb-8">
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Web & Mobile Apps</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Cloud & DevOps</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>API & Microservices</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Legacy Modernization</li>
-        </ul>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/services/custom-software-engineering" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/contact" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-            Start a project
-          </a>
-        </div>
       </div>
-      <div class="relative overflow-hidden rounded-2xl" style="aspect-ratio:4/3;">
-        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=600&fit=crop&q=80" alt="Custom Software Engineering" class="w-full h-full object-cover" style="transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);" onmouseenter="this.style.transform='scale(1.04)'" onmouseleave="this.style.transform='scale(1)'">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
-        <div class="absolute inset-0 pointer-events-none" style="mix-blend-mode:multiply; background:rgba(139,173,65,0.08);"></div>
+      <div class="flex flex-col gap-3">
+        <article class="service-card bg-white p-6 flex items-start gap-6">
+          <span class="icon-badge shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <h3 class="text-black text-[22px] leading-[1.2] font-medium">Monolithic to Microservices Transition</h3>
+        </article>
+        <article class="service-card bg-white p-6 flex items-start gap-6">
+          <span class="icon-badge shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3 class="text-black text-[22px] leading-[1.2] font-medium">Legacy Data Migration &amp; Sanitization</h3>
+        </article>
+        <article class="service-card bg-white p-6 flex items-start gap-6">
+          <span class="icon-badge shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6l-9.5 9.5-5-5L1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </span>
+          <h3 class="text-black text-[22px] leading-[1.2] font-medium">Continuous Improvement Infrastructure</h3>
+        </article>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <!-- Service Detail 3: UX/UI Design -->
-    <article class="svc-detail fade-up grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center py-16 lg:py-24" style="border-top:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <span class="text-brand-lime font-normal text-lg mb-4 block" style="letter-spacing:0.02em;">(03)</span>
-        <h3 class="text-2xl sm:text-3xl lg:text-[40px] font-bold text-white tracking-heading mb-5" style="line-height:1.1;">UX/UI Design</h3>
-        <p class="text-brand-muted leading-body mb-8 max-w-lg">
-          Research-driven design that converts. We craft interfaces where every interaction is intentional and every pixel serves the user's goal — not just something that looks good in a mockup.
-        </p>
-        <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mb-8">
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>User Research</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Prototyping</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Design Systems</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Usability Testing</li>
-        </ul>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/services/ux-ui-design" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/contact" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-            Start a project
-          </a>
-        </div>
-      </div>
-      <div class="relative overflow-hidden rounded-2xl" style="aspect-ratio:4/3;">
-        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop&q=80" alt="UX/UI Design" class="w-full h-full object-cover" style="transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);" onmouseenter="this.style.transform='scale(1.04)'" onmouseleave="this.style.transform='scale(1)'">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
-        <div class="absolute inset-0 pointer-events-none" style="mix-blend-mode:multiply; background:rgba(139,173,65,0.08);"></div>
-      </div>
-    </article>
-
-    <!-- Service Detail 4: Digital Consulting & Strategy -->
-    <article class="svc-detail fade-up grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center py-16 lg:py-24" style="border-top:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <span class="text-brand-lime font-normal text-lg mb-4 block" style="letter-spacing:0.02em;">(04)</span>
-        <h3 class="text-2xl sm:text-3xl lg:text-[40px] font-bold text-white tracking-heading mb-5" style="line-height:1.1;">Digital Consulting &amp; Strategy</h3>
-        <p class="text-brand-muted leading-body mb-8 max-w-lg">
-          Before a single line of code, we help you untangle the hard decisions. Research, prototyping, tech assessments, and strategic roadmapping that de-risks your investment and sharpens your vision.
-        </p>
-        <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mb-8">
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Discovery Workshops</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Tech Assessments</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Product Roadmapping</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Rapid Prototyping</li>
-        </ul>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/services/digital-consulting-strategy" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/contact" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-            Start a project
-          </a>
-        </div>
-      </div>
-      <div class="relative overflow-hidden rounded-2xl" style="aspect-ratio:4/3;">
-        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop&q=80" alt="Digital Consulting" class="w-full h-full object-cover" style="transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);" onmouseenter="this.style.transform='scale(1.04)'" onmouseleave="this.style.transform='scale(1)'">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
-        <div class="absolute inset-0 pointer-events-none" style="mix-blend-mode:multiply; background:rgba(139,173,65,0.08);"></div>
-      </div>
-    </article>
-
-    <!-- Service Detail 5: Nearshore Talent Solutions -->
-    <article class="svc-detail fade-up grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center py-16 lg:py-24" style="border-top:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <span class="text-brand-lime font-normal text-lg mb-4 block" style="letter-spacing:0.02em;">(05)</span>
-        <h3 class="text-2xl sm:text-3xl lg:text-[40px] font-bold text-white tracking-heading mb-5" style="line-height:1.1;">Nearshore Talent Solutions</h3>
-        <p class="text-brand-muted leading-body mb-8 max-w-lg">
-          Scale your team with senior engineers in your timezone. Our Guadalajara office provides dedicated talent that integrates seamlessly with your workflow — no offshore friction, no communication gaps.
-        </p>
-        <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mb-8">
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Dedicated Teams</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Same-Timezone</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Staff Augmentation</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Managed Delivery</li>
-        </ul>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/services/nearshore-talent-solutions" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/contact" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-            Start a project
-          </a>
-        </div>
-      </div>
-      <div class="relative overflow-hidden rounded-2xl" style="aspect-ratio:4/3;">
-        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop&q=80" alt="Nearshore Talent" class="w-full h-full object-cover" style="transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);" onmouseenter="this.style.transform='scale(1.04)'" onmouseleave="this.style.transform='scale(1)'">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
-        <div class="absolute inset-0 pointer-events-none" style="mix-blend-mode:multiply; background:rgba(139,173,65,0.08);"></div>
-      </div>
-    </article>
-
-    <!-- Service Detail 6: IoT & Emerging Tech -->
-    <article class="svc-detail fade-up grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center py-16 lg:py-24" style="border-top:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <span class="text-brand-lime font-normal text-lg mb-4 block" style="letter-spacing:0.02em;">(06)</span>
-        <h3 class="text-2xl sm:text-3xl lg:text-[40px] font-bold text-white tracking-heading mb-5" style="line-height:1.1;">IoT &amp; Emerging Tech</h3>
-        <p class="text-brand-muted leading-body mb-8 max-w-lg">
-          Connected devices, fleet management, FinTech platforms, and embedded systems engineering. We handle the full stack — from firmware to cloud dashboard — so your hardware and software speak the same language.
-        </p>
-        <ul class="grid grid-cols-2 gap-x-6 gap-y-3 mb-8">
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Fleet Management</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Embedded Systems</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>Real-Time Pipelines</li>
-          <li class="flex items-center gap-2 text-sm text-brand-dimmed"><span class="w-1.5 h-1.5 rounded-full bg-brand-lime flex-shrink-0"></span>FinTech Platforms</li>
-        </ul>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="/services/iot-emerging-tech" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-            Learn more
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/contact" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-            Start a project
-          </a>
-        </div>
-      </div>
-      <div class="relative overflow-hidden rounded-2xl" style="aspect-ratio:4/3;">
-        <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?w=800&h=600&fit=crop&q=80" alt="IoT & Emerging Tech" class="w-full h-full object-cover" style="transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);" onmouseenter="this.style.transform='scale(1.04)'" onmouseleave="this.style.transform='scale(1)'">
-        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent pointer-events-none"></div>
-        <div class="absolute inset-0 pointer-events-none" style="mix-blend-mode:multiply; background:rgba(139,173,65,0.08);"></div>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- MARQUEE TEXT STRIP (same as homepage)                    -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section style="background:#141414; padding:80px 0; overflow:hidden;">
-  <div class="marquee-xl-track" style="display:flex; align-items:center; width:max-content;">
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Let's work together</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">&#10022;</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Let's work together</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">&#10022;</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Let's work together</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">&#10022;</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Let's work together</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">&#10022;</span>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- FINAL CTA + FOOTER (with halo canvas)                   -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<div class="relative overflow-hidden" style="background:#0A0A0A;">
-  <!-- Three.js noise halo canvas -->
-  <div class="absolute inset-0 pointer-events-none" style="opacity:0; transition:opacity 2s ease;" id="halo-wrap">
-    <canvas id="halo-canvas" style="display:block; width:100%; height:100%;"></canvas>
-  </div>
-
-  <section id="contact" class="relative py-24 lg:py-40 z-10">
-    <div class="relative z-10 max-w-3xl mx-auto px-6 lg:px-8 text-center">
-      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-heading mb-6 text-white">
-        We ship what others are still scoping.
-      </h2>
-      <p class="text-lg mb-10 max-w-xl mx-auto text-brand-muted">
-        Whether you're integrating AI into an existing product or building from scratch, we're ready to help you ship something extraordinary.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-10">
-        <a href="/contact" class="btn-glow inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase tracking-label cursor-pointer" style="background:rgba(186,235,66,0.15); color:#BAEB42; border:1px solid rgba(186,235,66,0.3); backdrop-filter:blur(12px); margin-right:-0.04em;">
-          Start a project
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+  <!-- CTA -->
+  <section aria-label="Ready to accelerate" class="relative bg-darkbg overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse 800px 400px at 30% 50%, rgba(186,235,66,0.18), transparent 70%), radial-gradient(ellipse 600px 400px at 80% 50%, rgba(186,235,66,0.12), transparent 70%); mix-blend-mode: screen;"></div>
+    <div class="container-1280 relative flex flex-col gap-8 px-5 md:px-10 py-16 md:py-[100px]">
+      <p class="mono-label text-lime">// ready_to_accelerate</p>
+      <h2 class="text-paper hero-md max-w-4xl">Ready to Accelerate Your <span class="italic">Sequence</span>?</h2>
+      <p class="text-paper/60 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3] max-w-3xl">Don't let traditional engineering speeds hold your vision hostage. Partner with the Kinetic Architects.</p>
+      <div class="flex flex-wrap gap-4 md:gap-5">
+        <a href="/contact.html" class="btn-hover-light inline-flex items-center gap-2.5 bg-white text-black rounded-md px-4 py-2.5 text-[16px] md:text-[18px]">
+          Schedule a Speed Audit
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="/work.html" class="inline-flex items-center gap-2.5 border border-paper/30 text-paper rounded-md px-4 py-2.5 text-[16px] md:text-[18px] hover:border-lime hover:text-lime transition-colors">
+          View Case Studies
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="relative z-10 py-16">
-  <div class="max-w-[1320px] mx-auto px-6 lg:px-8">
-    <div class="grid md:grid-cols-4 gap-10 mb-12">
-      <!-- Logo + tagline -->
-      <div class="md:col-span-1">
-        <img src="brand_assets/Metova_Logo_Dark.png" alt="Metova" class="h-8 mb-4">
-        <p class="text-sm text-brand-muted leading-body">AI development and custom software company. Building products that scale since 2006.</p>
-      </div>
-      <!-- Services -->
-      <div>
-        <h4 class="text-xs font-bold uppercase tracking-label text-white mb-4">Services</h4>
-        <ul class="space-y-2">
-          <li><a href="/services/ai-product-development" class="nav-link text-sm text-brand-muted cursor-pointer">AI Product Development</a></li>
-          <li><a href="/services/custom-software-engineering" class="nav-link text-sm text-brand-muted cursor-pointer">Custom Software</a></li>
-          <li><a href="/services/ux-ui-design" class="nav-link text-sm text-brand-muted cursor-pointer">UX/UI Design</a></li>
-          <li><a href="/services/nearshore-talent-solutions" class="nav-link text-sm text-brand-muted cursor-pointer">Nearshore Talent</a></li>
-        </ul>
-      </div>
-      <!-- Company -->
-      <div>
-        <h4 class="text-xs font-bold uppercase tracking-label text-white mb-4">Company</h4>
-        <ul class="space-y-2">
-          <li><a href="/about" class="nav-link text-sm text-brand-muted cursor-pointer">About</a></li>
-          <li><a href="/work" class="nav-link text-sm text-brand-muted cursor-pointer">Work</a></li>
-          <li><a href="/insights" class="nav-link text-sm text-brand-muted cursor-pointer">Insights</a></li>
-          <li><a href="/contact" class="nav-link text-sm text-brand-muted cursor-pointer">Contact</a></li>
-        </ul>
-      </div>
-      <!-- Offices -->
-      <div>
-        <h4 class="text-xs font-bold uppercase tracking-label text-white mb-4">Offices</h4>
-        <div class="space-y-3">
-          <div>
-            <div class="text-sm font-semibold text-white">Bentonville, AR</div>
-            <div class="text-xs text-brand-muted">United States Headquarters</div>
-          </div>
-          <div>
-            <div class="text-sm font-semibold text-white">Guadalajara, MX</div>
-            <div class="text-xs text-brand-muted">Mexico Headquarters</div>
-          </div>
+  <footer class="bg-black">
+    <div class="container-1280 flex flex-col gap-10 px-5 md:px-10 pt-16 md:pt-[100px] pb-5">
+      <div class="flex flex-col lg:flex-row gap-10 md:gap-16 pb-10 border-b border-white/10">
+        <div class="flex-1 flex flex-col gap-6 md:gap-8">
+          <p class="text-paper/60 text-[17px] md:text-[20px] leading-[1.3]">AI-Accelerated Engineering for companies that won't wait quarters to see results.</p>
+          <p class="mono text-lime text-[14px]">&copy; 2027 METOVA</p>
+        </div>
+        <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
+          <p class="font-bold leading-none">AI-Accelerated Delivery&trade;</p>
+          <a href="/services.html#design" class="nav-link leading-none">Generative UX Design</a>
+          <a href="/services.html#code" class="nav-link leading-none">AI-Assisted Coding</a>
+          <a href="/services.html#test" class="nav-link leading-none">Automated AI / Human Supervised QA</a>
+          <a href="/services.html#resolve" class="nav-link leading-none">Intelligent Bug Resolution</a>
+        </div>
+        <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
+          <p class="font-bold leading-none">Case studies</p>
+          <a href="/work.html" class="nav-link leading-none">{Case 1}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 2}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 3}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 4}</a>
         </div>
       </div>
-    </div>
-    <!-- Bottom bar -->
-    <div class="pt-8 border-t border-white/[0.1] flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-xs text-brand-muted">&copy; 2026 Metova, Inc. All rights reserved.</div>
-      <div class="flex items-center gap-6">
-        <a href="#" class="nav-link text-xs text-brand-muted cursor-pointer">Privacy Policy</a>
-        <a href="#" class="nav-link text-xs text-brand-muted cursor-pointer">Terms of Service</a>
+      <div class="flex flex-col lg:flex-row gap-4 md:gap-8 items-start lg:items-center justify-between pb-10">
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-5 w-auto" />
+        <p class="mono text-paper/25 text-[12px] tracking-[0.1em] uppercase leading-none">&copy; 2027 Metova. All rights reserved.</p>
       </div>
     </div>
-  </div>
-</footer>
-</div><!-- end aurora wrapper -->
+  </footer>
 
-<!-- External JS -->
-<script src="main.js" defer></script>
-<script type="module" src="keyring.mjs"></script>
-
-<!-- ═══ HERO GRID SHADER (Three.js) ═══ -->
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script>
-(function () {
-  const canvas = document.getElementById('svc-hero-grid');
-  const section = canvas ? canvas.parentElement : null;
-  if (!canvas || !section || typeof THREE === 'undefined') return;
-
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.setClearColor(0x000000, 0);
-
-  const scene = new THREE.Scene();
-  const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
-  const clock = new THREE.Clock();
-
-  const vertexShader = `
-    void main() {
-      gl_Position = vec4(position, 1.0);
-    }
-  `;
-
-  const fragmentShader = `
-    precision highp float;
-    uniform vec2 iResolution;
-    uniform float iTime;
-    uniform vec2 iMouse;
-
-    float random(vec2 st) {
-      return fract(sin(dot(st.xy, vec2(12.9898, 78.233))) * 43758.5453123);
-    }
-
-    void main() {
-      vec2 uv    = (gl_FragCoord.xy - 0.5 * iResolution.xy) / iResolution.y;
-      vec2 mouse = (iMouse - 0.5 * iResolution.xy) / iResolution.y;
-
-      float t         = iTime * 0.18;
-      float mouseDist = length(uv - mouse);
-
-      /* subtle mouse warp */
-      float warp = sin(mouseDist * 18.0 - t * 3.5) * 0.06;
-      warp *= smoothstep(0.45, 0.0, mouseDist);
-      uv += warp;
-
-      /* grid lines */
-      vec2 gridUv = abs(fract(uv * 9.0) - 0.5);
-      float line  = pow(1.0 - min(gridUv.x, gridUv.y), 38.0);
-
-      /* lime: #BAEB42 = rgb(186,235,66) */
-      vec3 lime = vec3(0.729, 0.922, 0.259);
-
-      /* base grid — clearly visible pulse */
-      vec3 color = lime * line * (0.55 + sin(t * 1.8) * 0.12);
-
-      /* energy nodes at grid intersections */
-      float energy = sin(uv.x * 18.0 + t * 4.0) * sin(uv.y * 18.0 + t * 2.5);
-      energy = smoothstep(0.78, 1.0, energy);
-      color += lime * energy * line * 0.9;
-
-      /* mouse glow */
-      float glow = smoothstep(0.18, 0.0, mouseDist);
-      color += lime * glow * 0.5;
-
-      /* soft border fade — only at outermost edges */
-      vec2 uvN = gl_FragCoord.xy / iResolution.xy;
-      float edgeFade = smoothstep(0.0, 0.06, uvN.x)
-                     * smoothstep(1.0, 0.94, uvN.x)
-                     * smoothstep(0.0, 0.04, uvN.y)
-                     * smoothstep(1.0, 0.96, uvN.y);
-
-      /* subtle noise grain */
-      color += random(uv + t * 0.08) * 0.02;
-
-      float alpha = clamp(length(color) * edgeFade, 0.0, 1.0);
-      gl_FragColor = vec4(color * edgeFade, alpha);
-    }
-  `;
-
-  const uniforms = {
-    iTime:       { value: 0 },
-    iResolution: { value: new THREE.Vector2() },
-    iMouse:      { value: new THREE.Vector2(0, 0) }
-  };
-
-  const material = new THREE.ShaderMaterial({ vertexShader, fragmentShader, uniforms, transparent: true });
-  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
-  scene.add(mesh);
-
-  function resize() {
-    const w  = section.clientWidth;
-    const h  = section.clientHeight;
-    const pr = renderer.getPixelRatio();
-    renderer.setSize(w, h, false);
-    uniforms.iResolution.value.set(w * pr, h * pr);
-    uniforms.iMouse.value.set((w * pr) / 2, (h * pr) / 2);
-  }
-  window.addEventListener('resize', resize);
-  resize();
-
-  function onMouseMove(e) {
-    const rect = section.getBoundingClientRect();
-    const pr   = renderer.getPixelRatio();
-    uniforms.iMouse.value.set(
-      (e.clientX - rect.left) * pr,
-      (section.clientHeight - (e.clientY - rect.top)) * pr
-    );
-  }
-  section.addEventListener('mousemove', onMouseMove);
-
-  renderer.setAnimationLoop(() => {
-    uniforms.iTime.value = clock.getElapsedTime();
-    renderer.render(scene, camera);
-  });
-})();
-</script>
-
-</body></html>
+  <script defer src="/assets/site.js"></script>
+</body>
+</html>

@@ -3,1091 +3,637 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Metova | AI Development & Custom Software Company</title>
-<meta name="description" content="Metova builds AI-powered products and custom software. 18+ years, 250M+ downloads, trusted by SiriusXM & TruGreen. From AI integration to full-stack development.">
-<meta name="keywords" content="AI development company, custom software development, AI product development, AI SaaS development, nearshore development, mobile app development">
+<title>Metova | AI-Accelerated Engineering — Ship in Weeks, Not Quarters</title>
+<meta name="description" content="Metova delivers AI-Accelerated Engineering: generative UX design, AI-assisted coding, automated QA, and intelligent bug resolution. Up to 40% faster delivery.">
 <link rel="canonical" href="https://metova.com/">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Metova | AI Development & Custom Software Company">
-<meta property="og:description" content="We build AI-powered products and custom software. 18+ years of shipping software trusted by SiriusXM, TruGreen, and 200+ brands.">
+<meta property="og:title" content="Metova | AI-Accelerated Engineering">
+<meta property="og:description" content="Ship in weeks. Not quarters. AI-native development methodology trusted by industry leaders.">
 <meta property="og:url" content="https://metova.com/">
 <meta property="og:site_name" content="Metova">
-
-<!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Metova | AI Development & Custom Software Company">
-<meta name="twitter:description" content="We build AI-powered products and custom software. 18+ years of shipping software trusted by SiriusXM, TruGreen, and 200+ brands.">
 
-<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
-<!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 
-<!-- Tailwind -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = {
   theme: {
     extend: {
       colors: {
-        brand: { green: '#8BAD41', lime: '#BAEB42', navy: '#001A33', surface: '#111111', bg: '#0F0F0F', muted: '#B0B1B5', dimmed: '#96979C' },
-        g: { 100:'#F3F8E8',200:'#D9EBA5',300:'#C5DC72',400:'#BAEB42',500:'#8BAD41',600:'#6E8C30',700:'#526921',400:'#374716',900:'#1C240B' },
-        n: { 100:'#E0EAF5',200:'#A3C0D9',300:'#5C8DB5',400:'#1A4D7A',500:'#001A33',600:'#001428',700:'#000E1C',400:'#000810',900:'#000204' }
+        lime: '#baeb42',
+        olive: '#6e8f12',
+        paper: '#f8f8f8',
+        ink: '#0a0a0a',
+        step1: '#ffc46a',
+        step2: '#8cd5fe',
+        step3: '#b5b5ff',
+        step4: '#e8affe',
+        clientbg: '#f2ffc8',
+        faqdark: '#2e2e2e'
       },
-      fontFamily: { brand: ['"Geist"', 'sans-serif'] },
-      letterSpacing: { display: '-0.03em', heading: '-0.02em', label: '0.04em' },
-      lineHeight: { body: '1.75' },
-      borderRadius: { card: '16px' }
+      fontFamily: { brand: ['"Geist"', 'system-ui', 'sans-serif'] },
+      letterSpacing: { hero: '-0.0375em' }
     }
   }
 }
 </script>
 
-<!-- JSON-LD: Organization -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Metova",
-  "url": "https://metova.com",
-  "logo": "https://metova.com/brand_assets/Metova_Logo_Dark.png",
-  "foundingDate": "2006",
-  "description": "Metova is an AI development and custom software company with 18+ years of experience building products trusted by SiriusXM, TruGreen, and 200+ brands.",
-  "address": [
-    { "@type": "PostalAddress", "addressLocality": "Bentonville", "addressRegion": "AR", "addressCountry": "US" },
-    { "@type": "PostalAddress", "addressLocality": "Guadalajara", "addressRegion": "Jalisco", "addressCountry": "MX" }
-  ],
-  "knowsAbout": ["AI Development", "Custom Software Development", "Mobile App Development", "UX/UI Design", "SaaS Development", "Machine Learning", "LLM Integration"],
-  "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 50, "maxValue": 200 }
-}
-</script>
-
-<!-- JSON-LD: FAQPage -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "How much does custom AI development cost?", "acceptedAnswer": { "@type": "Answer", "text": "Custom AI development typically ranges from $50,000 to $500,000+, depending on complexity, data requirements, model training needs, and integration scope. Metova provides detailed estimates after a free discovery session where we assess your specific needs, existing infrastructure, and desired outcomes." }},
-    { "@type": "Question", "name": "What industries does Metova serve?", "acceptedAnswer": { "@type": "Answer", "text": "Metova serves 10+ industries including healthcare, fintech, fitness, entertainment, logistics, energy, retail, and enterprise SaaS. Our clients range from Fortune 500 companies like SiriusXM to high-growth startups like FitOn." }},
-    { "@type": "Question", "name": "How long does it take to build an AI product?", "acceptedAnswer": { "@type": "Answer", "text": "A typical AI product takes 3 to 9 months from discovery to launch, depending on scope. Simple LLM integrations can ship in 4-6 weeks. Complex ML pipelines with custom model training may take 6-12 months. Metova's agile process delivers working prototypes within the first 2-4 weeks." }},
-    { "@type": "Question", "name": "What is the difference between AI consulting and AI development?", "acceptedAnswer": { "@type": "Answer", "text": "AI consulting focuses on strategy, feasibility studies, and roadmapping — helping you decide what to build and how. AI development is the actual engineering: building, training, deploying, and maintaining AI systems. Metova offers both, providing end-to-end service from strategy through production deployment." }},
-    { "@type": "Question", "name": "Does Metova offer nearshore development teams?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Metova operates a nearshore development center in Guadalajara, Mexico, providing dedicated engineering teams in US time zones at competitive rates. Our Talent Solutions program offers Employer of Record services, making it easy to scale your team with vetted Latin American engineers." }},
-    { "@type": "Question", "name": "What AI technologies does Metova work with?", "acceptedAnswer": { "@type": "Answer", "text": "Metova works with leading AI technologies including OpenAI GPT, Claude (Anthropic), LangChain, TensorFlow, PyTorch, Hugging Face, computer vision frameworks, and custom ML pipelines. We specialize in LLM integration, natural language processing, predictive analytics, and AI-powered SaaS platforms." }}
-  ]
-}
-</script>
-
-<!-- JSON-LD: BreadcrumbList -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://metova.com/" }]
-}
-</script>
-
-<link rel="stylesheet" href="styles.css">
-<!-- NOTE: Full CSS moved to styles.css -->
-<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
-<!-- Three.js imports for key ring -->
-<script async src="https://unpkg.com/es-module-shims@1.8.0/dist/es-module-shims.js"></script>
-<script type="importmap">
-{
-  "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
-    "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js"
+<style>
+  html, body { font-family: 'Geist', system-ui, sans-serif; background: #f8f8f8; }
+  .container-1280 { max-width: 1280px; margin-inline: auto; }
+  .hero-gradient {
+    background: linear-gradient(to bottom, rgba(248,248,248,0) 64.375%, #f8f8f8 100%);
   }
-}
-</script>
+  .cta-gradient {
+    background: linear-gradient(to bottom, rgba(248,248,248,0) 64.375%, #f8f8f8 100%);
+  }
+  .hero-bg {
+    background-image:
+      linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+      url('https://www.figma.com/api/mcp/asset/5dc58a1b-4efa-458a-9504-5fae3e04e9cc');
+    background-size: cover;
+    background-position: center;
+  }
+  .cta-bg-img {
+    background-image: url('https://www.figma.com/api/mcp/asset/bfff757f-df8e-4cee-8481-b901e649a0f2');
+    background-size: cover;
+    background-position: center;
+  }
+  .rec-blur {
+    background: radial-gradient(ellipse 70% 60% at 30% 30%, rgba(186,235,66,0.55) 0%, rgba(186,235,66,0) 70%);
+    filter: blur(60px);
+  }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  .client-photo-frame {
+    aspect-ratio: 414/542;
+    background-image: url('https://www.figma.com/api/mcp/asset/ce246f0d-b6b3-4c27-9465-ddb52c2b3cdd');
+    background-size: cover;
+    background-position: center;
+  }
+  .placeholder-frame {
+    aspect-ratio: 3/4;
+    background-image: url('https://www.figma.com/api/mcp/asset/b4ed7cba-56c3-4593-b779-ab05a4160a90');
+    background-size: cover;
+    background-position: center;
+  }
+  .slider-item { transition: color 200ms ease, opacity 200ms ease; }
+  .slider-item:hover { color: #f8f8f8; opacity: 1; }
+  .btn-hover-primary { transition: background-color 200ms ease, transform 200ms ease; }
+  .btn-hover-primary:hover { background-color: #1a1a1a; }
+  .btn-hover-light { transition: background-color 200ms ease; }
+  .btn-hover-light:hover { background-color: #e6e6e6; }
+  .nav-link { transition: color 200ms ease; }
+  .nav-link:hover { color: #baeb42; }
+  .loop-card { transition: background-color 200ms ease; }
+  .logo-cell img { filter: grayscale(100%) contrast(0.8); opacity: 0.7; transition: opacity 200ms ease, filter 200ms ease; }
+  .logo-cell:hover img { filter: grayscale(0%); opacity: 1; }
+  .arrow-icon { display: inline-block; vertical-align: middle; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
 </head>
-<body class="font-brand bg-brand-bg text-white antialiased overflow-x-hidden">
+<body class="bg-paper text-ink antialiased">
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 1: NAVIGATION                                   -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<nav id="navbar" class="fixed top-0 left-0 right-0 z-50" style="transition:transform 0.35s cubic-bezier(0.25,0.46,0.45,0.94);">
-  <div class="max-w-[1320px] mx-auto px-6 lg:px-8 flex items-center h-20" style="position:relative;">
-    <!-- Logo — left, fixed width so pill can be truly centered -->
-    <div class="flex-1 flex items-center">
-      <a href="/" class="flex-shrink-0" aria-label="Metova Home">
-        <img src="brand_assets/Metova_Logo_Dark.png" alt="Metova" class="h-8 lg:h-9">
+  <!-- NOISE TEXTURE OVERLAY -->
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <!-- =========================================== -->
+  <!-- TOP NAVIGATION (overlaying hero) -->
+  <!-- =========================================== -->
+  <nav data-nav-root class="absolute top-0 left-0 right-0 z-50">
+    <div class="container-1280 flex items-center gap-4 sm:gap-8 px-5 md:px-10 py-5">
+      <a href="/" class="flex-1 flex items-center" aria-label="Metova home">
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
       </a>
-    </div>
-    <!-- Desktop Nav Pill — absolutely centered on the nav bar -->
-    <div class="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full nav-pill" style="position:absolute; left:50%; transform:translateX(-50%);">
-      <a href="/services" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Services</a>
-      <a href="/work" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Work</a>
-      <a href="/about" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">About</a>
-      <a href="/insights" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Insights</a>
-      <a href="/contact" class="nav-pill-link px-5 py-2 rounded-full text-sm text-brand-muted cursor-pointer">Contact</a>
-    </div>
-    <!-- CTA — right, flex-1 so it mirrors logo side -->
-    <div class="flex-1 flex items-center justify-end">
-      <a href="/contact" class="hidden lg:inline-flex btn-lime items-center gap-2 px-6 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none; padding-top:16px; padding-bottom:16px;">
-        Start a project
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-      </a>
-    </div>
-    <!-- Mobile Menu Button -->
-    <button id="menu-btn" class="lg:hidden flex flex-col gap-1.5 p-2 cursor-pointer" aria-label="Open menu">
-      <span class="block w-6 h-0.5 bg-white transition-transform duration-200" id="bar1"></span>
-      <span class="block w-6 h-0.5 bg-white transition-opacity duration-200" id="bar2"></span>
-      <span class="block w-6 h-0.5 bg-white transition-transform duration-200" id="bar3"></span>
-    </button>
-  </div>
-  <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="lg:hidden fixed inset-0 top-20 bg-brand-bg/98 backdrop-blur-xl -translate-x-full transition-transform duration-300 z-40">
-    <div class="flex flex-col items-center justify-center gap-8 pt-16">
-      <a href="/services" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">Services</a>
-      <a href="/work" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">Work</a>
-      <a href="/about" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">About</a>
-      <a href="/insights" class="nav-link text-2xl font-semibold text-brand-muted cursor-pointer" onclick="closeMobile()">Insights</a>
-      <a href="/contact" class="nav-cta mt-4 inline-flex items-center gap-2 px-8 py-4 rounded-full text-base font-semibold cursor-pointer text-white border border-white/[0.15]" onclick="closeMobile()">Start a project</a>
-    </div>
-  </div>
-</nav>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 2: HERO                                          -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section id="hero" style="position:relative; min-height:120vh; overflow:hidden; background:#0F0F0F; display:flex; flex-direction:column;">
-
-  <!-- Background grid -->
-  <div class="hero-grid absolute inset-0 pointer-events-none" style="z-index:0;"></div>
-
-  <!-- Bottom glow -->
-  <div class="absolute left-1/2 -translate-x-1/2 pointer-events-none" style="bottom:0; width:min(90%,1000px); z-index:1;">
-    <img src="Bottom_Glow.png" alt="" style="width:100%; display:block; opacity:0.85;">
-  </div>
-
-  <!-- Noise overlay -->
-  <div class="noise-bg absolute inset-0 pointer-events-none" style="z-index:3;"></div>
-
-  <!-- 3D Logo — absolute right, desktop only, z:20 -->
-  <div class="hero-anim-1 hidden lg:block absolute pointer-events-none"
-    style="right:-40vw; top:-20%; transform:translateY(-50%); z-index:20; position:absolute; width:120vw; max-width:none;">
-    <img src="metova_logo_3d_big.png" class="hero-levitate w-full" alt="Metova 3D Logo" style="opacity:0.95;">
-  </div>
-
-  <!-- Main text content -->
-  <div style="padding-top:clamp(120px,12vh,160px); padding-left:clamp(24px,5.5vw,80px); padding-right:clamp(24px,5.5vw,80px); padding-bottom:80px;">
-
-    <!-- Pill badge -->
-    <!--<div class="hero-anim-2" style="display:inline-flex; align-items:center; gap:8px; padding:6px 10px; margin-bottom:clamp(24px,3vw,40px);">
-      <span style="width:8px;height:8px;border-radius:50%;background:#BAEB42;flex-shrink:0;"></span>
-      <span style="font-size:11px; font-weight:600; color:#fff; text-transform:uppercase; letter-spacing:0.15em; line-height:1;">AI Development &amp; Custom Software</span>
-    </div>-->
-
-    <!-- Headline lines -->
-    <!-- WE BUILD — z:30, in front of logo -->
-    <div class="hero-anim-3" style="position:relative; z-index:30;">
-      <h1 style="display:block; font-size:clamp(52px,8vw,124px); font-weight:400; line-height:0.92; letter-spacing:-0.03em; color:#fff; text-transform:uppercase; white-space:nowrap; margin:0;">WE BUILD</h1>
-    </div>
-    <!-- AI-POWERED — z:30, brand green -->
-    <div class="hero-anim-4" style="position:relative; z-index:30;">
-      <span style="display:block; font-size:clamp(52px,8vw,124px); font-weight:400; line-height:0.92; letter-spacing:-0.03em; color:#fff; text-transform:uppercase; white-space:nowrap;">AI-POWERED</span>
-    </div>
-    <!-- SOFTWARE THAT — z:5, behind logo -->
-    <div class="hero-anim-5" style="position:relative; z-index:5; margin-bottom: 16px;">
-      <span style="display:block; font-size:clamp(52px,8vw,124px); font-weight:400; line-height:0.92; letter-spacing:-0.03em; color:#fff; text-transform:uppercase; white-space:nowrap;">SOFTWARE THAT</span>
-    </div>
-    <!-- SCALES — clip-path reveal, z:30, lime + wide tracking per Figma -->
-    <div class="scales-outer" style="position:relative; display:inline-block; z-index:30;">
-      <span class="scales-inner" style="font-size:clamp(52px,8vw,124px); font-weight:400; line-height:0.92; letter-spacing:0.24em; color:#BAEB42; text-transform:uppercase; margin-right:-0.24em;">SCALES</span>
-      <span class="scales-border"></span>
-      <span class="scales-handle sh-tl"></span>
-      <span class="scales-handle sh-tr"></span>
-      <span class="scales-handle sh-bl"></span>
-      <span class="scales-handle sh-br"></span>
-      <span class="scales-cursor">
-        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M2 18L8 12M8 12H4M8 12V16" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M18 2L12 8M12 8H16M12 8V4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </span>
-    </div>
-
-    <!-- Mobile logo (below headline) -->
-    <div class="hero-anim-1 lg:hidden mt-10 flex justify-center" style="position:relative; z-index:10;">
-      <img src="metova_logo_3d_big.png" class="hero-levitate" style="max-width:280px; width:72%;" alt="Metova 3D Logo">
-    </div>
-
-    <!-- Description + CTAs -->
-    <div style="position:relative; z-index:30; max-width:520px; margin-top:clamp(28px,3.5vw,56px);">
-      <p class="hero-anim-7" style="color:#9CA3AF; font-size:clamp(13px,1vw,15px); line-height:1.8; margin:0;">
-        From intelligent automation to custom AI products — 18 years of shipping software trusted by SiriusXM, TruGreen, and 200+ brands.
-      </p>
-      <div class="hero-anim-8" style="display:flex; flex-wrap:wrap; gap:16px; margin-top:clamp(24px,3vw,40px);">
-        <a href="/contact" class="btn-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase cursor-pointer" style="background:linear-gradient(170deg,#8BAD41,#BAEB42); color:#0F0F0F; letter-spacing:0.04em; margin-right:-0.04em; line-height:1; text-decoration:none;">
-          Start a project
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      <ul class="nav-desktop items-center gap-5 text-paper text-base">
+        <li><a href="/ai-accelerated-delivery.html" class="nav-link">AI-Accelerated Delivery&trade;</a></li>
+        <li><a href="/services.html" class="nav-link">Services</a></li>
+        <li><a href="/work.html" class="nav-link">Case studies</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/insights.html" class="nav-link">Insights</a></li>
+      </ul>
+      <div class="flex-1 flex justify-end items-center gap-2">
+        <a href="/contact.html" class="nav-desktop btn-hover-light items-center gap-2.5 bg-white text-black rounded-md px-4 py-2.5 text-[16px] xl:text-[18px] font-normal cursor-pointer">
+          Schedule a Speed Audit
+          <svg class="arrow-icon" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
-        <a href="/work" class="btn-lime inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold uppercase cursor-pointer" style="border:1px solid rgba(186,235,66,0.25); color:rgba(186,235,66,0.85); letter-spacing:0.04em; margin-right:-0.04em; background:rgba(186,235,66,0.07); line-height:1; text-decoration:none;">
-          View Our Work
-        </a>
+        <button type="button" class="hamburger nav-mobile-btn" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
       </div>
     </div>
-  </div>
+  </nav>
 
-  <!-- Stats Bar -->
-  <div style="position:relative; z-index:40; background:rgba(20,20,20,0.5); border-top:1px solid rgba(0,0,0,0.6); backdrop-filter:blur(24px) saturate(1.2); -webkit-backdrop-filter:blur(24px) saturate(1.2); margin-top:auto;">
-    <div class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-3">
-      <!-- Downloads -->
-      <div class="stat-box fade-up flex flex-col items-center justify-center gap-4 sm:gap-6 py-10 px-6 sm:py-[90px] sm:px-6" style="border-bottom:1px solid rgba(255,255,255,0.06);">
-        <div style="display:flex; align-items:center; gap:8px; padding-left:8px;">
-          <span class="stat-dot-el" style="width:8px;height:8px;border-radius:50%;background:#BAEB42;flex-shrink:0;"></span>
-          <span class="stat-label-txt" style="font-size:12px; font-weight:400; text-transform:uppercase; letter-spacing:0.04em; color:#fff; line-height:1; white-space:nowrap;">Downloads</span>
-        </div>
-        <div class="stat-num stat-value" style="font-size:clamp(40px,6vw,88px); font-weight:600; color:#fff; line-height:1; text-align:center;" data-target="250" data-prefix="" data-suffix="M+">0</div>
-      </div>
-      <!-- Revenue Generated -->
-      <div class="stat-box fade-up flex flex-col items-center justify-center gap-4 sm:gap-6 py-10 px-6 sm:py-[90px] sm:px-6" style="border-bottom:1px solid rgba(255,255,255,0.06);">
-        <div style="display:flex; align-items:center; gap:8px; padding-left:8px;">
-          <span class="stat-dot-el" style="width:8px;height:8px;border-radius:50%;background:#BAEB42;flex-shrink:0;"></span>
-          <span class="stat-label-txt" style="font-size:12px; font-weight:400; text-transform:uppercase; letter-spacing:0.04em; color:#fff; line-height:1; white-space:nowrap;">Revenue Generated</span>
-        </div>
-        <div class="stat-num stat-value" style="font-size:clamp(40px,6vw,88px); font-weight:600; color:#fff; line-height:1; text-align:center;" data-target="1" data-prefix="$" data-suffix="B+">0</div>
-      </div>
-      <!-- Years of Experience -->
-      <div class="stat-box fade-up flex flex-col items-center justify-center gap-4 sm:gap-6 py-10 px-6 sm:py-[90px] sm:px-6">
-        <div style="display:flex; align-items:center; gap:8px; padding-left:8px;">
-          <span class="stat-dot-el" style="width:8px;height:8px;border-radius:50%;background:#BAEB42;flex-shrink:0;"></span>
-          <span class="stat-label-txt" style="font-size:12px; font-weight:400; text-transform:uppercase; letter-spacing:0.04em; color:#fff; line-height:1; white-space:nowrap;">Years of Experience</span>
-        </div>
-        <div class="stat-num stat-value" style="font-size:clamp(40px,6vw,88px); font-weight:600; color:#fff; line-height:1; text-align:center;" data-target="18" data-prefix="" data-suffix="+">0</div>
-      </div>
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" data-mobile-nav aria-hidden="true">
+    <div class="mobile-menu-header">
+      <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 w-auto" />
+      <button type="button" class="hamburger" aria-label="Close menu" data-mobile-nav-close>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
     </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 4: WHAT SETS US APART                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="relative py-[108px]">
-  <div class="max-w-[1320px] mx-auto px-6 lg:px-8 flex flex-col items-center gap-16">
-
-    <!-- Header -->
-    <div class="flex flex-col items-center gap-4 text-center fade-up">
-      <div class="inline-flex items-center gap-2 p-2">
-        <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-        <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">What Sets Us Apart</span>
-      </div>
-      <h2 class="text-4xl lg:text-5xl font-bold tracking-heading">
-        Why Leading Brands Choose <span class="text-brand-green">Metova</span>
-      </h2>
-    </div>
-
-    <!-- Brand auto-slide (moved here from hero per Figma) -->
-    <div class="w-full overflow-hidden opacity-50" style="mask-image:linear-gradient(to right,transparent,black 15%,black 85%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,black 15%,black 85%,transparent);">
-      <div class="ticker-track flex items-center gap-16 whitespace-nowrap" style="width:max-content;">
-        <span class="text-sm font-semibold tracking-widest uppercase">SiriusXM</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">TruGreen</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">Elevault</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">Forbes</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">FitOn</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">MyBambu</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">SiriusXM</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">TruGreen</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">Elevault</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">Forbes</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">FitOn</span>
-        <span class="text-sm font-semibold tracking-widest uppercase">MyBambu</span>
-      </div>
-    </div>
-
-    <!-- 3×2 feature grid — thin border dividers, no card backgrounds -->
-    <div class="w-full grid grid-cols-1 md:grid-cols-3">
-
-      <!-- Row 1 -->
-      <div class="fade-up flex flex-col gap-4 p-8 border-b md:border-b-0 md:border-r" style="border-color:rgba(255,255,255,0.1);">
-        <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(186,235,66,0.08);border:1px solid rgba(139,173,65,0.2);">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8BAD41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-        </div>
-        <h3 class="text-lg font-bold">AI-First Approach</h3>
-        <p class="text-sm text-brand-muted leading-[1.75]">We don't bolt on AI as an afterthought. Every solution is designed with intelligent automation at its core, from architecture to deployment.</p>
-      </div>
-      <div class="fade-up flex flex-col gap-4 p-8 border-b md:border-b-0 md:border-r" style="border-color:rgba(255,255,255,0.1);">
-        <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(186,235,66,0.08);border:1px solid rgba(139,173,65,0.2);">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8BAD41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        </div>
-        <h3 class="text-lg font-bold">18+ Years Shipping</h3>
-        <p class="text-sm text-brand-muted leading-[1.75]">Since 2006, we've delivered 250M+ downloads and $1B+ in client revenue. We don't just build — we ship products that perform at scale.</p>
-      </div>
-      <div class="fade-up flex flex-col gap-4 p-8 border-b md:border-b-0" style="border-color:rgba(255,255,255,0.1);">
-        <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(186,235,66,0.08);border:1px solid rgba(139,173,65,0.2);">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8BAD41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <h3 class="text-lg font-bold">Nearshore Talent</h3>
-        <p class="text-sm text-brand-muted leading-[1.75]">Dedicated teams in your timezone from our Guadalajara office. Senior engineers, competitive rates, seamless collaboration — no offshore friction.</p>
-      </div>
-
-      <!-- Row 2 -->
-      <div class="fade-up flex flex-col gap-4 p-8 border-b md:border-b-0 md:border-r md:border-t" style="border-color:rgba(255,255,255,0.1);">
-        <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(186,235,66,0.08);border:1px solid rgba(139,173,65,0.2);">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8BAD41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-        </div>
-        <h3 class="text-lg font-bold">Full-Stack Delivery</h3>
-        <p class="text-sm text-brand-muted leading-[1.75]">Strategy, design, development, QA, and marketing — all under one roof. No hand-off gaps, no finger-pointing. One team, start to finish.</p>
-      </div>
-      <div class="fade-up flex flex-col gap-4 p-8 border-b md:border-b-0 md:border-r md:border-t" style="border-color:rgba(255,255,255,0.1);">
-        <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(186,235,66,0.08);border:1px solid rgba(139,173,65,0.2);">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8BAD41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-        </div>
-        <h3 class="text-lg font-bold">Proven at Scale</h3>
-        <p class="text-sm text-brand-muted leading-[1.75]">From SiriusXM to TruGreen, our products serve millions of users daily. We engineer for real-world load, not demo-day perfection.</p>
-      </div>
-      <div class="fade-up flex flex-col gap-4 p-8 md:border-t" style="border-color:rgba(255,255,255,0.1);">
-        <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(186,235,66,0.08);border:1px solid rgba(139,173,65,0.2);">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8BAD41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-        </div>
-        <h3 class="text-lg font-bold">Speed to Market</h3>
-        <p class="text-sm text-brand-muted leading-[1.75]">Working prototypes in 2-4 weeks. Our five-phase agile process eliminates wasted cycles and gets your product in front of users fast.</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 4B: MARQUEE TEXT STRIP                           -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section style="background:#141414; padding:80px 0; overflow:hidden;">
-  <div class="marquee-xl-track" style="display:flex; align-items:center; width:max-content;">
-    <!-- 4 copies → seamless -50% loop -->
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Services Thoughtfully-shaped</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">✦</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Services Thoughtfully-shaped</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">✦</span>
-    <!-- duplicate set for seamless -50% loop -->
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Services Thoughtfully-shaped</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">✦</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:600; font-size:clamp(52px,7.5vw,108px); color:rgba(139,173,65,0.4); white-space:nowrap; letter-spacing:-0.88px; padding-right:clamp(32px,4vw,64px);">Services Thoughtfully-shaped</span>
-    <span style="font-family:'Anek Telugu',sans-serif; font-weight:300; font-size:clamp(36px,5vw,72px); color:rgba(139,173,65,0.25); white-space:nowrap; padding-right:clamp(32px,4vw,64px);">✦</span>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 5: SERVICES                                      -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section id="services" style="background:#141414; border-top:1px solid rgba(255,255,255,0.1); border-bottom:1px solid rgba(255,255,255,0.1); padding:108px 0;">
-
-  <!-- Centered header -->
-  <div class="flex flex-col gap-7 items-center text-center px-6 mb-[32px] fade-up">
-    <div class="flex items-center gap-2 px-2 py-2">
-      <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-      <span class="text-xs font-normal uppercase text-white" style="letter-spacing:0.04em; line-height:1;">OUR SERVICES</span>
-    </div>
-    <h2 class="font-bold leading-[1.1] tracking-[-0.88px]" style="font-size:clamp(32px,3vw,44px);">
-      AI Development Meets<br>18 Years of Product Engineering
-    </h2>
-    <p class="text-[#b0b1b5] leading-7 max-w-[562px]" style="font-size:16px;">
-      Metova is a full-service AI development and custom software company. We combine cutting-edge artificial intelligence with battle-tested engineering practices to build products that perform at enterprise scale.
-    </p>
-  </div>
-
-  <!-- Service rows with Three.js dotted background -->
-  <div class="relative overflow-hidden" id="service-rows-wrapper">
-    <!-- Three.js wave dots canvas — sits behind rows (Three.js sets its own pixel dimensions) -->
-    <canvas id="services-dots-canvas" style="position:absolute; top:0; left:0; z-index:0; pointer-events:none; opacity:1;"></canvas>
-
-    <!-- Service rows — padded container (borders inset 60px from section edge per Figma) -->
-    <div class="px-4 sm:px-8 lg:px-[60px]" style="position:relative; z-index:1;">
-
-      <!-- Row 1: AI Product Development -->
-      <a href="/services/ai-product-development" class="service-row fade-up" data-svc-img="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=640&h=440&fit=crop&q=80" style="text-decoration:none; display:block;">
-        <div class="svc-inner flex items-start gap-8 px-4 sm:px-8 lg:px-[60px]" style="padding-top:48px; padding-bottom:40px;">
-          <span class="shrink-0 font-normal" style="font-size:24px; line-height:22.75px; color:#BAEB42;">(01)</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-bold text-white" style="font-size:clamp(20px,2.5vw,32px); line-height:normal;">AI Product Development</h3>
-            <p class="text-[#b0b1b5] text-sm max-w-[474px]" style="line-height:22.75px;">Custom AI/ML solutions, LLM integration, intelligent automation, and AI-powered SaaS platforms.</p>
-          </div>
-        </div>
+    <nav aria-label="Mobile">
+      <a href="/ai-accelerated-delivery.html">AI-Accelerated Delivery&trade;</a>
+      <a href="/services.html">Services</a>
+      <a href="/work.html">Case studies</a>
+      <a href="/about.html">About</a>
+      <a href="/insights.html">Insights</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="/contact.html" class="mobile-menu-cta">
+        Schedule a Speed Audit
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
-
-      <!-- Row 2: Custom Software Development -->
-      <a href="/services/custom-software-engineering" class="service-row fade-up" data-svc-img="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=640&q=80" style="text-decoration:none; display:block;">
-        <div class="svc-inner flex items-start gap-8 px-4 sm:px-8 lg:px-[60px]" style="padding-top:48px; padding-bottom:40px;">
-          <span class="shrink-0 font-normal" style="font-size:24px; line-height:22.75px; color:#BAEB42;">(02)</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-bold text-white" style="font-size:clamp(20px,2.5vw,32px); line-height:normal;">Custom Software Development</h3>
-            <p class="text-[#b0b1b5] text-sm max-w-[474px]" style="line-height:22.75px;">Full-stack web and mobile applications built to scale across iOS, Android, and enterprise platforms.</p>
-          </div>
-        </div>
-      </a>
-
-      <!-- Row 3: Digital Consulting & Strategy -->
-      <a href="/services/digital-consulting-strategy" class="service-row fade-up" data-svc-img="https://images.unsplash.com/photo-1552664730-d307ca884978?w=640&q=80" style="text-decoration:none; display:block;">
-        <div class="svc-inner flex items-start gap-8 px-4 sm:px-8 lg:px-[60px]" style="padding-top:48px; padding-bottom:40px;">
-          <span class="shrink-0 font-normal" style="font-size:24px; line-height:22.75px; color:#BAEB42;">(03)</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-bold text-white" style="font-size:clamp(20px,2.5vw,32px); line-height:normal;">Digital Consulting &amp; Strategy</h3>
-            <p class="text-[#b0b1b5] text-sm max-w-[474px]" style="line-height:22.75px;">Research, prototyping, tech assessments, and strategic roadmapping for digital transformation.</p>
-          </div>
-        </div>
-      </a>
-
-      <!-- Row 4: UX/UI Design -->
-      <a href="/services/ux-ui-design" class="service-row fade-up" data-svc-img="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=640&q=80" style="text-decoration:none; display:block;">
-        <div class="svc-inner flex items-start gap-8 px-4 sm:px-8 lg:px-[60px]" style="padding-top:48px; padding-bottom:40px;">
-          <span class="shrink-0 font-normal" style="font-size:24px; line-height:22.75px; color:#BAEB42;">(04)</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-bold text-white" style="font-size:clamp(20px,2.5vw,32px); line-height:normal;">UX/UI Design</h3>
-            <p class="text-[#b0b1b5] text-sm max-w-[474px]" style="line-height:22.75px;">Human-centered design for complex products. Research-driven interfaces that users love.</p>
-          </div>
-        </div>
-      </a>
-
-      <!-- Row 5: Nearshore Talent Solutions -->
-      <a href="/services/nearshore-talent-solutions" class="service-row fade-up" data-svc-img="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=640&q=80" style="text-decoration:none; display:block;">
-        <div class="svc-inner flex items-start gap-8 px-4 sm:px-8 lg:px-[60px]" style="padding-top:48px; padding-bottom:40px;">
-          <span class="shrink-0 font-normal" style="font-size:24px; line-height:22.75px; color:#BAEB42;">(05)</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-bold text-white" style="font-size:clamp(20px,2.5vw,32px); line-height:normal;">Nearshore Talent Solutions</h3>
-            <p class="text-[#b0b1b5] text-sm max-w-[474px]" style="line-height:22.75px;">Dedicated engineering teams from Latin America, your timezone. Employer of Record services included.</p>
-          </div>
-        </div>
-      </a>
-
-      <!-- Row 6: IoT & Emerging Tech -->
-      <a href="/services/iot-emerging-tech" class="service-row fade-up" data-svc-img="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?w=640&q=80" style="text-decoration:none; display:block;">
-        <div class="svc-inner flex items-start gap-8 px-4 sm:px-8 lg:px-[60px]" style="padding-top:48px; padding-bottom:40px;">
-          <span class="shrink-0 font-normal" style="font-size:24px; line-height:22.75px; color:#BAEB42;">(06)</span>
-          <div class="flex flex-col gap-4">
-            <h3 class="font-bold text-white" style="font-size:clamp(20px,2.5vw,32px); line-height:normal;">IoT &amp; Emerging Tech</h3>
-            <p class="text-[#b0b1b5] text-sm max-w-[474px]" style="line-height:22.75px;">Connected devices, fleet management, FinTech solutions, and embedded systems engineering.</p>
-          </div>
-        </div>
-      </a>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- Floating cursor-following image (outside overflow:hidden) -->
-<div class="svc-float-img" id="svc-float-img">
-  <img src="" alt="">
-</div>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 6: AI-FIRST DEVELOPMENT                           -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="relative overflow-hidden" style="padding-top:108px;">
-  <!-- Header -->
-  <div class="flex flex-col items-center gap-5 px-6 lg:px-8 mb-8">
-    <!-- Pill -->
-    <div class="ai-pill-glow inline-flex items-center gap-2 p-2 rounded-full">
-      <span class="w-2 h-2 rounded-full shrink-0" style="background:#8242EA;"></span>
-      <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">AI-First Development</span>
-    </div>
-    <!-- Heading -->
-    <h2 class="text-3xl sm:text-4xl lg:text-[48px] font-bold text-center leading-[1] lg:leading-[48px] tracking-[-0.02em]">
-      Not Just Another AI Buzzword.<br><span style="color:#B398EC;">Real AI. Shipped.</span>
-    </h2>
-    <!-- Paragraph -->
-    <p class="text-center max-w-[666px] leading-[28px]" style="font-size:16px; color:#B0B1B5;">
-      Metova is an AI development company that builds production-grade intelligent systems — not slide decks. We integrate large language models, computer vision, and predictive analytics into products used by millions.
-    </p>
-  </div>
-
-  <!-- Cards Row -->
-  <div style="width:100%; height:0.56px; background:rgba(179,152,236,0.6);"></div>
-  <div class="flex flex-col md:flex-row items-stretch" style="background:rgba(20,20,20,0.5);">
-    <!-- LLM & NLP Integration -->
-    <a href="#" class="ai-card flex-1 flex flex-col border-b md:border-b-0 group" style="border-color:rgba(179,152,236,0.6); border-right:0.56px solid rgba(179,152,236,0.6); text-decoration:none; color:inherit;">
-      <div class="flex items-center justify-center px-6 lg:px-8 pt-12 pb-6" style="overflow:visible;">
-        <div class="ai-float-wrap" style="animation-delay:0s; max-width:100%;">
-          <img src="LLM-NLP.png" alt="LLM & NLP Integration" class="ai-card-img w-full max-w-[295px] object-contain" style="opacity:0.9;">
-        </div>
-      </div>
-      <div class="flex flex-col gap-[10px] px-6 lg:px-8 py-8 mt-auto" style="background:rgba(20,20,20,0.5); backdrop-filter:blur(24px) saturate(1.2); -webkit-backdrop-filter:blur(24px) saturate(1.2);">
-        <h3 class="text-2xl font-bold" style="color:#B398EC; line-height:28px;">LLM &amp; NLP Integration</h3>
-        <p class="text-sm leading-[24.5px]" style="color:#B0B1B5;">GPT, Claude, and custom language models integrated into your product workflows. Chatbots, content generation, document processing, and semantic search at scale.</p>
-        <span class="ai-card-explore inline-flex items-center gap-2 text-xs font-semibold uppercase mt-2" style="color:#B398EC; letter-spacing:0.12em; transition:color 0.25s ease, gap 0.3s ease;">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transition:transform 0.3s cubic-bezier(0.34,1.56,0.64,1);"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
-      </div>
-    </a>
-    <!-- Computer Vision & ML -->
-    <a href="#" class="ai-card flex-1 flex flex-col border-b md:border-b-0 group" style="border-color:rgba(179,152,236,0.6); border-right:0.56px solid rgba(179,152,236,0.6); text-decoration:none; color:inherit;">
-      <div class="flex items-center justify-center px-6 lg:px-8 pt-12 pb-6" style="overflow:visible;">
-        <div class="ai-float-wrap" style="animation-delay:0.9s; max-width:100%;">
-          <img src="Computer-vision.png" alt="Computer Vision & ML" class="ai-card-img w-full max-w-[298px] object-contain" style="opacity:0.9;">
-        </div>
-      </div>
-      <div class="flex flex-col gap-[10px] px-6 lg:px-8 py-8 mt-auto" style="background:rgba(20,20,20,0.5); backdrop-filter:blur(24px) saturate(1.2); -webkit-backdrop-filter:blur(24px) saturate(1.2);">
-        <h3 class="text-2xl font-bold" style="color:#B398EC; line-height:28px;">Computer Vision &amp; ML</h3>
-        <p class="text-sm leading-[24.5px]" style="color:#B0B1B5;">Image recognition, video analysis, object detection, and custom ML pipelines using TensorFlow, PyTorch, and Hugging Face. Trained on your data, deployed to your cloud.</p>
-        <span class="ai-card-explore inline-flex items-center gap-2 text-xs font-semibold uppercase mt-2" style="color:#B398EC; letter-spacing:0.12em; transition:color 0.25s ease, gap 0.3s ease;">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transition:transform 0.3s cubic-bezier(0.34,1.56,0.64,1);"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
-      </div>
-    </a>
-    <!-- AI-Powered SaaS -->
-    <a href="#" class="ai-card flex-1 flex flex-col group" style="border-color:rgba(179,152,236,0.6); text-decoration:none; color:inherit;">
-      <div class="flex items-center justify-center px-6 lg:px-8 pt-12 pb-6" style="overflow:visible;">
-        <div class="ai-float-wrap" style="animation-delay:1.8s; max-width:100%;">
-          <img src="AI-Powered.png" alt="AI-Powered SaaS" class="ai-card-img w-full max-w-[295px] object-contain" style="opacity:0.9;">
-        </div>
-      </div>
-      <div class="flex flex-col gap-[10px] px-6 lg:px-8 py-8 mt-auto" style="background:rgba(20,20,20,0.5); backdrop-filter:blur(24px) saturate(1.2); -webkit-backdrop-filter:blur(24px) saturate(1.2);">
-        <h3 class="text-2xl font-bold" style="color:#B398EC; line-height:28px;">AI-Powered SaaS</h3>
-        <p class="text-sm leading-[24.5px]" style="color:#B0B1B5;">End-to-end AI SaaS product development from architecture to launch. Predictive analytics, recommendation engines, and intelligent automation built into your platform.</p>
-        <span class="ai-card-explore inline-flex items-center gap-2 text-xs font-semibold uppercase mt-2" style="color:#B398EC; letter-spacing:0.12em; transition:color 0.25s ease, gap 0.3s ease;">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transition:transform 0.3s cubic-bezier(0.34,1.56,0.64,1);"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span>
-      </div>
-    </a>
-  </div>
-  <div style="width:100%; height:0.56px; background:rgba(179,152,236,0.6);"></div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 7: WHY CHOOSE US / CASE STUDIES                  -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- Case studies: desktop = sticky left + scrolling right images; mobile = vertical cards -->
-<section id="case-studies" style="background:#141414;">
-
-  <!-- ── MOBILE: vertical cards (lg:hidden) ── -->
-  <div class="lg:hidden px-6 py-24">
-    <div class="text-center mb-12">
-      <div class="inline-flex items-center gap-2 p-2 mb-4">
-        <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-        <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">Proven Results</span>
-      </div>
-      <h2 class="text-3xl sm:text-4xl font-bold tracking-[-0.02em]">
-        Products Used by <span style="color:#BAEB42;">Millions</span>
-      </h2>
-    </div>
-    <div class="flex flex-col gap-12">
-      <!-- Mobile Card 1 -->
-      <div class="fade-up">
-        <div class="aspect-square overflow-hidden mb-6" style="background:#1A1A1A;">
-          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=800&fit=crop" alt="FitOn" class="w-full h-full object-cover">
-        </div>
-        <h3 class="text-2xl font-bold mb-3" style="color:#9CA3AF;">FitOn</h3>
-        <div class="flex gap-2 mb-4 overflow-x-auto" style="-webkit-overflow-scrolling:touch; scrollbar-width:none;">
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Cloud Infrastructure</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Mobile Dev</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">DevOps</span>
-        </div>
-        <p class="text-sm leading-[22.75px] mb-6" style="color:#B0B1B5;">Cut Azure hosting costs by 50% while scaling to millions of active users through intelligent infrastructure optimization.</p>
-        <a href="/work/fiton" class="inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none;">View Case Study</a>
-      </div>
-      <!-- Mobile Card 2 -->
-      <div class="fade-up">
-        <div class="aspect-square overflow-hidden mb-6" style="background:#1A1A1A;">
-          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=800&fit=crop" alt="MyBambu" class="w-full h-full object-cover">
-        </div>
-        <h3 class="text-2xl font-bold mb-3" style="color:#9CA3AF;">MyBambu</h3>
-        <div class="flex gap-2 mb-4 overflow-x-auto" style="-webkit-overflow-scrolling:touch; scrollbar-width:none;">
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">FinTech</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Full-Stack Dev</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">UX Design</span>
-        </div>
-        <p class="text-sm leading-[22.75px] mb-6" style="color:#B0B1B5;">Built a neobanking platform for underserved communities with real-time payments, virtual cards, and bilingual support.</p>
-        <a href="/work/mybambu" class="inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none;">View Case Study</a>
-      </div>
-      <!-- Mobile Card 3 -->
-      <div class="fade-up">
-        <div class="aspect-square overflow-hidden mb-6" style="background:#1A1A1A;">
-          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=800&h=800&fit=crop" alt="Barwis Methods" class="w-full h-full object-cover">
-        </div>
-        <h3 class="text-2xl font-bold mb-3" style="color:#9CA3AF;">Barwis Methods</h3>
-        <div class="flex gap-2 mb-4 overflow-x-auto" style="-webkit-overflow-scrolling:touch; scrollbar-width:none;">
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Health &amp; Fitness</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Mobile Dev</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">UX Design</span>
-        </div>
-        <p class="text-sm leading-[22.75px] mb-6" style="color:#B0B1B5;">Designed and developed a performance training platform connecting elite athletes with data-driven workout programs.</p>
-        <a href="/work/barwis" class="inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none;">View Case Study</a>
-      </div>
-      <!-- Mobile Card 4 -->
-      <div class="fade-up">
-        <div class="aspect-square overflow-hidden mb-6" style="background:#1A1A1A;">
-          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=800&h=800&fit=crop" alt="FleetPulse" class="w-full h-full object-cover">
-        </div>
-        <h3 class="text-2xl font-bold mb-3" style="color:#9CA3AF;">FleetPulse</h3>
-        <div class="flex gap-2 mb-4 overflow-x-auto" style="-webkit-overflow-scrolling:touch; scrollbar-width:none;">
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">IoT</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Fleet Management</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Data Analytics</span>
-        </div>
-        <p class="text-sm leading-[22.75px] mb-6" style="color:#B0B1B5;">Real-time fleet tracking and predictive maintenance platform managing 12,000+ vehicles across North America with 99.9% uptime.</p>
-        <a href="#" class="inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none;">View Case Study</a>
-      </div>
-      <!-- Mobile Card 5 -->
-      <div class="fade-up">
-        <div class="aspect-square overflow-hidden mb-6" style="background:#1A1A1A;">
-          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=800&fit=crop" alt="MediSync" class="w-full h-full object-cover">
-        </div>
-        <h3 class="text-2xl font-bold mb-3" style="color:#9CA3AF;">MediSync</h3>
-        <div class="flex gap-2 mb-4 overflow-x-auto" style="-webkit-overflow-scrolling:touch; scrollbar-width:none;">
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Healthcare</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">AI Integration</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">HIPAA Compliance</span>
-        </div>
-        <p class="text-sm leading-[22.75px] mb-6" style="color:#B0B1B5;">AI-powered patient scheduling and triage system that reduced wait times by 40% across a 200-clinic hospital network.</p>
-        <a href="#" class="inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none;">View Case Study</a>
-      </div>
-      <!-- Mobile Card 6 -->
-      <div class="fade-up">
-        <div class="aspect-square overflow-hidden mb-6" style="background:#1A1A1A;">
-          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&h=800&fit=crop" alt="Verdant" class="w-full h-full object-cover">
-        </div>
-        <h3 class="text-2xl font-bold mb-3" style="color:#9CA3AF;">Verdant</h3>
-        <div class="flex gap-2 mb-4 overflow-x-auto" style="-webkit-overflow-scrolling:touch; scrollbar-width:none;">
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">E-Commerce</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">UX Design</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border whitespace-nowrap shrink-0" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Full-Stack Dev</span>
-        </div>
-        <p class="text-sm leading-[22.75px] mb-6" style="color:#B0B1B5;">Sustainable marketplace platform connecting eco-conscious consumers with verified green brands. 3x revenue growth in first year post-launch.</p>
-        <a href="#" class="inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none;">View Case Study</a>
-      </div>
-      <!-- Mobile: View All Projects -->
-      <a href="#" class="fade-up flex items-center justify-center mt-12 py-6 text-sm uppercase tracking-[2px] font-normal" style="color:rgba(255,255,255,0.5); font-family:monospace; background:#1A1A1A; border:0.556px solid rgba(255,255,255,0.1); text-decoration:none;">[ <span style="color:#BAEB42;">VIEW ALL PROJECTS</span> ]</a>
     </div>
   </div>
 
-  <!-- ── DESKTOP: sticky scroll (hidden below lg) ── -->
-  <div class="hidden lg:block" id="cs-desktop">
-    <!-- Tall wrapper — height = 100vh × number of case studies for scroll room -->
-    <div class="relative" id="cs-scroll-wrapper" style="height:600vh;">
-      <!-- Sticky container pinned at top -->
-      <div class="sticky top-0 h-screen flex" style="overflow:hidden;">
-        <!-- LEFT column — text -->
-        <div class="w-[45%] flex flex-col justify-between px-[60px] py-24">
-          <div>
-            <div class="inline-flex items-center gap-2 p-2 mb-6">
-              <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-              <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">Proven Results</span>
-            </div>
-            <h2 class="text-[48px] font-bold leading-[1] tracking-[-0.02em] mb-12">
-              Products Used by<br><span style="color:#fff;">Millions</span>
-            </h2>
-            <!-- Client name — crossfades -->
-            <div class="relative flex items-baseline gap-4" style="min-height:40px;">
-              <span class="cs-client-num shrink-0 font-normal transition-all duration-500" style="font-size:24px; line-height:22.75px; color:#BAEB42; opacity:1;">(01)</span>
-              <h3 class="cs-client-name text-[32px] font-bold leading-[1] tracking-[-0.01em] transition-all duration-500" style="opacity:1; color:#9CA3AF;">FitOn</h3>
-            </div>
-          </div>
-          <div>
-            <!-- Tags — crossfade (muted so CTA stands out) -->
-            <div class="cs-tags flex flex-wrap gap-2 mb-6 transition-all duration-500" style="opacity:1;">
-              <span class="text-[10px] font-medium uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Cloud Infrastructure</span>
-              <span class="text-[10px] font-medium uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">Mobile Dev</span>
-              <span class="text-[10px] font-medium uppercase tracking-[0.04em] px-3 py-1.5 rounded-full border" style="color:#9CA3AF; border-color:rgba(156,163,175,0.2); background:rgba(156,163,175,0.06);">DevOps</span>
-            </div>
-            <!-- Description — crossfades -->
-            <p class="cs-description text-[16px] leading-[28px] max-w-[380px] mb-8 transition-all duration-500" style="color:#B0B1B5; opacity:1;">Cut Azure hosting costs by 50% while scaling to millions of active users through intelligent infrastructure optimization.</p>
-            <!-- CTA button — crossfades -->
-            <a href="#" class="cs-cta inline-flex items-center justify-center rounded-full text-white text-sm font-semibold uppercase transition-all duration-500" style="padding:17px 33px; letter-spacing:2.1px; line-height:20px; border:1px solid rgba(255,255,255,0.2); background-image:linear-gradient(177deg, rgba(139,173,65,0.3) 6%, rgba(186,235,66,0.3) 94%); text-decoration:none; opacity:1;">View Case Study</a>
-          </div>
-        </div>
-        <!-- RIGHT column — images scroll via translateY -->
-        <div class="w-[55%] relative overflow-hidden">
-          <div class="cs-images-track absolute top-0 left-0 w-full flex flex-col" style="gap:24px; padding:24px 24px 24px 0;">
-            <a href="/work/fiton" class="cs-img aspect-square w-full block cursor-pointer" style="background:#1A1A1A;">
-              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=800&fit=crop" alt="FitOn" class="w-full h-full object-cover">
-            </a>
-            <a href="/work/mybambu" class="cs-img aspect-square w-full block cursor-pointer" style="background:#1A1A1A;">
-              <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=800&fit=crop" alt="MyBambu" class="w-full h-full object-cover">
-            </a>
-            <a href="/work/barwis" class="cs-img aspect-square w-full block cursor-pointer" style="background:#1A1A1A;">
-              <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=800&h=800&fit=crop" alt="Barwis Methods" class="w-full h-full object-cover">
-            </a>
-            <a href="#" class="cs-img aspect-square w-full block cursor-pointer" style="background:#1A1A1A;">
-              <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=800&h=800&fit=crop" alt="FleetPulse" class="w-full h-full object-cover">
-            </a>
-            <a href="#" class="cs-img aspect-square w-full block cursor-pointer" style="background:#1A1A1A;">
-              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=800&fit=crop" alt="MediSync" class="w-full h-full object-cover">
-            </a>
-            <a href="#" class="cs-img aspect-square w-full block cursor-pointer" style="background:#1A1A1A;">
-              <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&h=800&fit=crop" alt="Verdant" class="w-full h-full object-cover">
-            </a>
-            <!-- View All Projects card -->
-            <a href="/work" class="w-full flex items-end justify-end p-8 group" style="background:#1A1A1A; border:0.556px solid rgba(255,255,255,0.1); text-decoration:none; height:180px;">
-              <span class="text-sm uppercase tracking-[2px] font-normal transition-colors duration-300" style="color:rgba(255,255,255,0.5); font-family:monospace; letter-spacing:2px;">[ <span class="group-hover:text-white transition-colors duration-300" style="color:#BAEB42;">VIEW ALL PROJECTS</span> ]</span>
-            </a>
-          </div>
-        </div>
+  <!-- =========================================== -->
+  <!-- HERO SECTION -->
+  <!-- =========================================== -->
+  <section aria-label="Hero" class="relative w-full hero-bg overflow-hidden">
+    <div class="absolute inset-0 hero-gradient pointer-events-none"></div>
+    <div class="container-1280 relative flex flex-col justify-end gap-8 sm:gap-10 px-5 md:px-10 pt-32 sm:pt-40 pb-10 min-h-[620px] sm:min-h-[720px]">
+      <!-- Telemetry tag -->
+      <p class="mono-label text-paper/50 reveal reveal-1">// engine_status / 04 engines running</p>
+
+      <!-- Top row: headline + slider -->
+      <div class="flex flex-col lg:flex-row gap-10 lg:gap-[120px] items-start lg:items-end w-full">
+        <h1 class="hero-xl text-paper font-normal">
+          <span class="block text-lime reveal reveal-2">Ship in weeks.</span>
+          <span class="block reveal reveal-3">Not <span class="italic">quarters</span>.</span>
+        </h1>
+        <ul class="flex-1 flex flex-col gap-3 text-[16px] sm:text-[18px] lg:text-[20px] leading-none lg:pb-2 reveal reveal-4" role="list" aria-label="Our capabilities">
+          <li class="slider-item text-paper cursor-pointer"><span class="mono-label text-paper/40 mr-3">01</span>Generative UX Design</li>
+          <li class="slider-item text-paper/50 cursor-pointer"><span class="mono-label text-paper/30 mr-3">02</span>AI-Assisted Coding</li>
+          <li class="slider-item text-paper/50 cursor-pointer"><span class="mono-label text-paper/30 mr-3">03</span>Automated AI / Human Supervised QA</li>
+          <li class="slider-item text-paper/50 cursor-pointer"><span class="mono-label text-paper/30 mr-3">04</span>Intelligent Bug Resolution</li>
+        </ul>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 8: OUR EXPERTISE — 3D Key Ring                    -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="relative py-24 lg:py-32">
-  <div class="max-w-[1320px] mx-auto px-6 lg:px-8">
-    <div class="text-center mb-8 fade-up">
-      <div class="inline-flex items-center gap-2 p-2 mb-4">
-        <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-        <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">Our Expertise</span>
-      </div>
-      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-heading">
-        Technologies We <span class="text-brand-green">Master</span>
-      </h2>
-    </div>
-    <!-- 3D Key Ring Canvas -->
-    <div id="keyring-container" style="width:100%; height:clamp(400px,50vw,700px); position:relative; border-radius:16px; overflow:hidden; cursor:grab;">
-      <div id="keyring-loading" style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#B0B1B5; font-size:14px; pointer-events:none; transition:opacity 0.5s; z-index:2;">Loading...</div>
-      <!-- Tooltip -->
-      <div id="keyring-tooltip" style="position:absolute; pointer-events:none; z-index:10; opacity:0; transition:opacity 0.18s ease, transform 0.18s ease; transform:translateY(6px);">
-        <div style="background:rgba(15,15,15,0.92); border:1px solid rgba(139,173,65,0.25); border-radius:12px; padding:12px 16px; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); box-shadow:0 8px 32px rgba(0,0,0,0.5), 0 0 20px rgba(139,173,65,0.06); min-width:160px; max-width:240px;">
-          <div id="keyring-tooltip-title" style="font-size:15px; font-weight:700; color:#8BAD41; margin-bottom:4px; letter-spacing:-0.01em;"></div>
-          <div id="keyring-tooltip-desc" style="font-size:12px; color:#B0B1B5; line-height:1.5; letter-spacing:0.01em;"></div>
+      <!-- Bottom row: paragraph + clutch -->
+      <div class="flex flex-col lg:flex-row gap-6 lg:gap-5 items-start lg:items-center w-full reveal reveal-5">
+        <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+          <p class="text-paper text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.25] max-w-md">
+            Up to <span class="stat-num text-lime">40%</span> faster delivery through our<br class="hidden sm:inline">AI-native development methodology.
+          </p>
+          <svg class="hidden md:block text-lime shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <p class="text-lime text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.25] italic">We don't just write code; we engineer speed.</p>
         </div>
-      </div>
-    </div>
-    <!-- Fallback tech list for accessibility / SEO -->
-    <noscript>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">AI/ML</div><p class="text-xs text-brand-muted">TensorFlow, PyTorch, Hugging Face</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">LLMs</div><p class="text-xs text-brand-muted">GPT, Claude, LangChain, RAG</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">iOS</div><p class="text-xs text-brand-muted">Swift, SwiftUI, Objective-C</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">Android</div><p class="text-xs text-brand-muted">Kotlin, Jetpack Compose</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">React</div><p class="text-xs text-brand-muted">Next.js, React Native, TypeScript</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">Cloud</div><p class="text-xs text-brand-muted">AWS, Azure, GCP, Kubernetes</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">IoT</div><p class="text-xs text-brand-muted">Embedded, Zebra, Fleet Mgmt</p></div>
-        <div class="rounded-card p-6 border border-white/[0.1] text-center" style="background:#1A1A1A;"><div class="text-xl font-extrabold text-brand-green mb-1">Data</div><p class="text-xs text-brand-muted">PostgreSQL, MongoDB, Redis</p></div>
-      </div>
-    </noscript>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 9: ABOUT                                         -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section id="about" class="relative overflow-hidden noise-overlay" style="background:#0F0F0F; padding:0;">
-
-  <!-- Particle canvas — covers ENTIRE section -->
-  <canvas id="hww-particles" style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:0;"></canvas>
-
-  <!-- Floating decorative orbs -->
-  <div style="position:absolute; top:10%; left:-5%; width:500px; height:500px; background:radial-gradient(circle, rgba(186,235,66,0.07) 0%, transparent 65%); filter:blur(80px); pointer-events:none; animation:breathe-glow 8s ease-in-out infinite; z-index:0;"></div>
-  <div style="position:absolute; bottom:15%; right:-8%; width:400px; height:400px; background:radial-gradient(circle, rgba(139,173,65,0.05) 0%, transparent 65%); filter:blur(60px); pointer-events:none; animation:breathe-glow 10s ease-in-out infinite 3s; z-index:0;"></div>
-
-  <!-- Floating shape decorations -->
-  <div style="position:absolute; top:18%; right:12%; width:12px; height:12px; border:1.5px solid rgba(186,235,66,0.2); border-radius:50%; animation:float-slow 7s ease-in-out infinite; pointer-events:none; z-index:1;"></div>
-  <div style="position:absolute; top:55%; left:8%; width:8px; height:8px; background:rgba(186,235,66,0.15); border-radius:2px; animation:float-slow-alt 9s ease-in-out infinite 1s; pointer-events:none; z-index:1;"></div>
-  <div style="position:absolute; bottom:20%; right:20%; width:6px; height:6px; background:rgba(186,235,66,0.12); border-radius:50%; animation:float-slow 6s ease-in-out infinite 2s; pointer-events:none; z-index:1;"></div>
-
-  <!-- Top border -->
-  <div style="width:100%; height:0.556px; background:rgba(255,255,255,0.08); position:relative; z-index:2;"></div>
-
-  <!-- ====== ABOUT INTRO — with frosted overlay that fades out ====== -->
-  <div class="relative" style="z-index:2;">
-    <!-- Frosted overlay: solid at top, fades to transparent at bottom -->
-    <div style="position:absolute; inset:0; background:linear-gradient(to bottom, #0F0F0F 0%, #0F0F0F 40%, rgba(15,15,15,0.85) 65%, rgba(15,15,15,0.4) 85%, transparent 100%); pointer-events:none; z-index:1;"></div>
-
-    <!-- Top row: About text left, Location cards right — flush to section top -->
-    <div class="relative flex flex-col lg:flex-row" style="z-index:2; border-bottom:0.56px solid rgba(255,255,255,0.12);">
-
-      <!-- Left column: About content -->
-      <div class="flex-1 px-6 lg:px-[60px]" style="padding-top:120px; padding-bottom:80px;">
-        <!-- Pill -->
-        <div class="inline-flex items-center gap-2 p-2 mb-10 fade-up">
-          <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-          <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">About Metova</span>
-        </div>
-        <!-- Headline -->
-        <h2 class="fade-up font-bold tracking-[-0.03em] text-white mb-8" style="font-size:clamp(32px,4.5vw,56px); line-height:1.05;">
-          <span style="color:#BAEB42;">18 years</span> building products people actually <em style="font-style:normal; color:#BAEB42;">use.</em>
-        </h2>
-        <!-- Supporting copy -->
-        <p class="fade-up text-[16px] leading-[28px]" style="color:#B0B1B5; max-width:560px;">
-          From startups to Fortune 500 — we build, scale, and ship intelligent software across AI, mobile, web, and emerging tech.
-        </p>
-      </div>
-
-      <!-- Right column: Location cards — flush top, full height, no corner brackets -->
-      <div class="fade-up flex flex-col sm:flex-row lg:flex-row shrink-0 loc-cards-wrap" style="border-left:0.56px solid rgba(255,255,255,0.12); position:relative;">
-        <!-- Bentonville -->
-        <div class="loc-card" style="padding:28px 32px; border-right:0.56px solid rgba(255,255,255,0.12); transition: background 0.4s ease, transform 0.5s cubic-bezier(0.25,0.46,0.45,0.94); cursor:pointer;">
-          <div class="flex items-center gap-5">
-            <div class="pulse-dot"></div>
-            <div>
-              <span class="text-white font-semibold text-[15px]">Bentonville, AR</span>
-              <span class="block text-[13px] mt-1" style="color:#B0B1B5;">U.S. Headquarters</span>
-              <span class="block text-[12px] mt-2 uppercase tracking-[0.04em] font-medium" style="color:rgba(186,235,66,0.5);">60+ team members</span>
-            </div>
+        <div class="lg:ml-auto flex flex-col items-start lg:items-end gap-1">
+          <div class="flex items-center gap-1 text-[14px] sm:text-[16px] leading-[1.2]">
+            <span class="mono text-paper/50"><span class="text-paper">4.8</span>/5</span>
+            <span class="text-[#e62415]" aria-label="5 out of 5 stars">★★★★★</span>
           </div>
+          <p class="text-paper/50 text-[13px] sm:text-[15px] leading-[1.2]">impartial reviews on <span class="text-paper">clutch.co</span></p>
         </div>
-        <!-- Guadalajara -->
-        <div class="loc-card" style="padding:28px 32px; transition: background 0.4s ease, transform 0.5s cubic-bezier(0.25,0.46,0.45,0.94); cursor:pointer;">
-          <div class="flex items-center gap-5">
-            <div class="pulse-dot" style="animation-delay:0.4s;"></div>
-            <div>
-              <span class="text-white font-semibold text-[15px]">Guadalajara, MX</span>
-              <span class="block text-[13px] mt-1" style="color:#B0B1B5;">Mexico Headquarters</span>
-              <span class="block text-[12px] mt-2 uppercase tracking-[0.04em] font-medium" style="color:rgba(186,235,66,0.5);">40+ team members</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- ====== HOW WE WORK — zigzag (particles bleed through from canvas above) ====== -->
-  <div class="relative" style="padding:80px 0 120px; z-index:2;">
-
-    <!-- Center heading -->
-    <div class="text-center mb-20 relative z-10 px-6">
-      <div class="inline-flex items-center gap-2 p-2 mb-4 fade-up">
-        <span class="w-2 h-2 rounded-full shrink-0" style="background:#BAEB42;"></span>
-        <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">How We Work</span>
-      </div>
-      <h3 class="fade-up font-bold tracking-[-0.02em] text-white" style="font-size:clamp(28px,3.5vw,44px); line-height:1.15;">
-        From Idea to Launch
-      </h3>
-    </div>
-
-    <!-- Zigzag cards + SVG connectors -->
-    <div id="hww-zigzag" class="relative z-10 flex flex-col gap-10 lg:gap-0 px-6 lg:px-[60px] max-w-[1200px] mx-auto">
-
-      <!-- SVG connector layer — above cards -->
-      <svg id="hww-connectors" style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:5; overflow:visible;"></svg>
-
-      <!-- Row 01 — left -->
-      <div class="hww-row fade-up" style="margin-bottom:60px;">
-        <div class="hww-card" data-step="1" data-side="left">
-          <div class="corner-bl"></div><div class="corner-br"></div>
-          <span class="text-[13px] font-medium mb-3 block" style="color:#BAEB42;">01</span>
-          <h4 class="text-[20px] font-bold text-white mb-3">Discovery</h4>
-          <p class="text-[14px] leading-[24px]" style="color:#B0B1B5;">Deep dive into your goals, users, market, and technical landscape to define the path forward.</p>
-          <span class="block mt-4 text-[11px] uppercase tracking-[0.04em] font-medium" style="color:rgba(186,235,66,0.5);">1–2 weeks</span>
-        </div>
-      </div>
-
-      <!-- Row 02 — right -->
-      <div class="hww-row hww-right fade-up" style="margin-bottom:60px;">
-        <div class="hww-card" data-step="2" data-side="right">
-          <div class="corner-bl"></div><div class="corner-br"></div>
-          <span class="text-[13px] font-medium mb-3 block" style="color:#BAEB42;">02</span>
-          <h4 class="text-[20px] font-bold text-white mb-3">Strategy & Proposal</h4>
-          <p class="text-[14px] leading-[24px]" style="color:#B0B1B5;">Architecture, timeline, and pricing — transparent from day one. No surprises, no guesswork.</p>
-          <span class="block mt-4 text-[11px] uppercase tracking-[0.04em] font-medium" style="color:rgba(186,235,66,0.5);">1–2 weeks</span>
-        </div>
-      </div>
-
-      <!-- Row 03 — left -->
-      <div class="hww-row fade-up" style="margin-bottom:60px;">
-        <div class="hww-card" data-step="3" data-side="left">
-          <div class="corner-bl"></div><div class="corner-br"></div>
-          <span class="text-[13px] font-medium mb-3 block" style="color:#BAEB42;">03</span>
-          <h4 class="text-[20px] font-bold text-white mb-3">Build & Ship</h4>
-          <p class="text-[14px] leading-[24px]" style="color:#B0B1B5;">Bi-weekly demos, continuous delivery. You see working software, not slide decks.</p>
-          <span class="block mt-4 text-[11px] uppercase tracking-[0.04em] font-medium" style="color:rgba(186,235,66,0.5);">4–12 weeks</span>
-        </div>
-      </div>
-
-      <!-- Row 04 — right -->
-      <div class="hww-row hww-right fade-up">
-        <div class="hww-card" data-step="4" data-side="right">
-          <div class="corner-bl"></div><div class="corner-br"></div>
-          <span class="text-[13px] font-medium mb-3 block" style="color:#BAEB42;">04</span>
-          <h4 class="text-[20px] font-bold text-white mb-3">Scale & Support</h4>
-          <p class="text-[14px] leading-[24px]" style="color:#B0B1B5;">Post-launch optimization, monitoring, and growth engineering as your product scales.</p>
-          <span class="block mt-4 text-[11px] uppercase tracking-[0.04em] font-medium" style="color:rgba(186,235,66,0.5);">Ongoing</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- Bottom border -->
-  <div style="width:100%; height:0.556px; background:rgba(255,255,255,0.08);"></div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 11: TESTIMONIAL                                  -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section class="relative py-24 lg:py-32" style="background:#141414;">
-  <div class="max-w-[900px] mx-auto px-6 lg:px-8 text-center fade-up">
-    <!-- Large quote mark -->
-    <svg class="mx-auto mb-8 opacity-50" width="48" height="48" viewBox="0 0 24 24" fill="#8BAD41"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zm12 0c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
-    <blockquote class="text-xl sm:text-2xl lg:text-3xl font-light leading-relaxed tracking-tight mb-8" style="color:rgba(255,255,255,0.85);">
-      "Metova delivered beyond our expectations. Their team understood our vision and built a product that has transformed how we serve our clients. The technical expertise and commitment to quality are unmatched."
-    </blockquote>
-    <div>
-      <div class="text-base font-bold text-white">Healthcare Technology CEO</div>
-      <div class="text-sm text-brand-muted mt-1">Innovator Health</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 12: FAQ                                          -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<section id="faq" class="relative">
-  <div class="lg:grid lg:grid-cols-2">
-    <!-- Left column: heading -->
-    <div class="px-6 lg:px-0 mb-12 lg:mb-0 lg:flex lg:items-start lg:pt-16">
-      <div class="lg:max-w-xl lg:pl-8 fade-up pt-16 lg:pt-0">
-        <div class="inline-flex items-center gap-2 p-2 mb-4">
-          <span class="w-2 h-2 shrink-0" style="background:#BAEB42;"></span>
-          <span class="text-xs font-normal text-white uppercase whitespace-nowrap" style="letter-spacing:0.04em; line-height:1;">FAQ</span>
-        </div>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-heading leading-tight">
-          Answers to<br><span class="text-brand-green">Your Queries</span>
-        </h2>
-      </div>
-    </div>
-    <!-- Right column: accordion — full width to right edge -->
-    <div class="flex flex-col px-6 lg:px-0">
-        <!-- FAQ 1 -->
-        <div class="faq-item open fade-up border-b border-white/[0.1] cursor-pointer" onclick="toggleFaq(this)">
-          <div class="flex items-center justify-between p-6">
-            <h3 class="text-base font-semibold pr-4">How much does custom AI development cost?</h3>
-            <span class="faq-icon flex-shrink-0 text-brand-green text-2xl font-light leading-none">+</span>
-          </div>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-sm text-brand-muted leading-body">Custom AI development typically ranges from $50,000 to $500,000+, depending on complexity, data requirements, model training needs, and integration scope. Metova provides detailed estimates after a free discovery session where we assess your specific needs, existing infrastructure, and desired outcomes. Simple LLM integrations start around $25,000, while complex ML platforms with custom model training typically fall in the $150,000-$400,000 range.</p>
-          </div>
-        </div>
-        <!-- FAQ 2 -->
-        <div class="faq-item fade-up border-b border-white/[0.1] cursor-pointer" onclick="toggleFaq(this)">
-          <div class="flex items-center justify-between p-6">
-            <h3 class="text-base font-semibold pr-4">What industries does Metova serve?</h3>
-            <span class="faq-icon flex-shrink-0 text-brand-green text-2xl font-light leading-none">+</span>
-          </div>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-sm text-brand-muted leading-body">Metova serves 10+ industries including healthcare, fintech, fitness, entertainment, logistics, energy, retail, and enterprise SaaS. Our clients range from Fortune 500 companies like SiriusXM and TruGreen to high-growth startups like FitOn and MyBambu. We bring deep domain expertise to each vertical, understanding the unique regulatory, technical, and user experience challenges that each industry presents.</p>
-          </div>
-        </div>
-        <!-- FAQ 3 -->
-        <div class="faq-item fade-up border-b border-white/[0.1] cursor-pointer" onclick="toggleFaq(this)">
-          <div class="flex items-center justify-between p-6">
-            <h3 class="text-base font-semibold pr-4">How long does it take to build an AI product?</h3>
-            <span class="faq-icon flex-shrink-0 text-brand-green text-2xl font-light leading-none">+</span>
-          </div>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-sm text-brand-muted leading-body">A typical AI product takes 3 to 9 months from discovery to launch, depending on scope. Simple LLM integrations can ship in 4-6 weeks. Complex ML pipelines with custom model training may take 6-12 months. Metova's agile process delivers working prototypes within the first 2-4 weeks, so you see tangible progress from day one rather than waiting months for a big-bang reveal.</p>
-          </div>
-        </div>
-        <!-- FAQ 4 -->
-        <div class="faq-item fade-up border-b border-white/[0.1] cursor-pointer" onclick="toggleFaq(this)">
-          <div class="flex items-center justify-between p-6">
-            <h3 class="text-base font-semibold pr-4">What's the difference between AI consulting and AI development?</h3>
-            <span class="faq-icon flex-shrink-0 text-brand-green text-2xl font-light leading-none">+</span>
-          </div>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-sm text-brand-muted leading-body">AI consulting focuses on strategy, feasibility studies, and roadmapping — helping you decide what to build and how. AI development is the actual engineering: building, training, deploying, and maintaining AI systems. Metova offers both, providing end-to-end service from strategy through production deployment. Many clients start with a consulting engagement to validate feasibility before committing to full development.</p>
-          </div>
-        </div>
-        <!-- FAQ 5 -->
-        <div class="faq-item fade-up border-b border-white/[0.1] cursor-pointer" onclick="toggleFaq(this)">
-          <div class="flex items-center justify-between p-6">
-            <h3 class="text-base font-semibold pr-4">Does Metova offer nearshore development teams?</h3>
-            <span class="faq-icon flex-shrink-0 text-brand-green text-2xl font-light leading-none">+</span>
-          </div>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-sm text-brand-muted leading-body">Yes. Metova operates a nearshore development center in Guadalajara, Mexico, providing dedicated engineering teams in US time zones at competitive rates. Our Talent Solutions program offers Employer of Record services, making it easy to scale your team with vetted Latin American engineers who work as embedded members of your organization — same standup, same Slack, same sprint.</p>
-          </div>
-        </div>
-        <!-- FAQ 6 -->
-        <div class="faq-item fade-up cursor-pointer" onclick="toggleFaq(this)">
-          <div class="flex items-center justify-between p-6">
-            <h3 class="text-base font-semibold pr-4">What AI technologies does Metova work with?</h3>
-            <span class="faq-icon flex-shrink-0 text-brand-green text-2xl font-light leading-none">+</span>
-          </div>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-sm text-brand-muted leading-body">Metova works with leading AI technologies including OpenAI GPT, Claude (Anthropic), LangChain, TensorFlow, PyTorch, Hugging Face, computer vision frameworks like OpenCV, and vector databases like Pinecone and Weaviate. We specialize in LLM integration, natural language processing, predictive analytics, recommendation engines, and AI-powered SaaS platforms. We're technology-agnostic — we choose the best tool for each project.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!-- SECTION 13: FINAL CTA + CONTACT + FOOTER (shared aurora wrapper) -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<div class="relative overflow-hidden" style="background:#0A0A0A;">
-  <!-- Three.js noise halo canvas -->
-  <div class="absolute inset-0 pointer-events-none" style="opacity:0; transition:opacity 2s ease;" id="halo-wrap">
-    <canvas id="halo-canvas" style="display:block; width:100%; height:100%;"></canvas>
-  </div>
-
-  <section id="contact" class="relative py-24 lg:py-40 z-10">
-    <div class="relative z-10 max-w-3xl mx-auto px-6 lg:px-8 text-center">
-      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-heading mb-6 text-white">
-        We ship what others are still scoping.
-      </h2>
-      <p class="text-lg mb-10 max-w-xl mx-auto text-brand-muted">
-        Whether you're integrating AI into an existing product or building from scratch, we're ready to help you ship something extraordinary.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-10">
-        <a href="/contact" class="btn-glow inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-bold uppercase tracking-label cursor-pointer" style="background:rgba(186,235,66,0.15); color:#BAEB42; border:1px solid rgba(186,235,66,0.3); backdrop-filter:blur(12px); margin-right:-0.04em;">
-          Start a project
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-        </a>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="relative z-10 py-16">
-  <div class="max-w-[1320px] mx-auto px-6 lg:px-8">
-    <div class="grid md:grid-cols-4 gap-10 mb-12">
-      <!-- Logo + tagline -->
-      <div class="md:col-span-1">
-        <img src="brand_assets/Metova_Logo_Dark.png" alt="Metova" class="h-8 mb-4">
-        <p class="text-sm text-brand-muted leading-body">AI development and custom software company. Building products that scale since 2006.</p>
+  <!-- =========================================== -->
+  <!-- PROOF STRIP -->
+  <!-- =========================================== -->
+  <section aria-label="Impact metrics" class="bg-paper">
+    <div class="container-1280 flex flex-col md:flex-row items-stretch md:items-center justify-center gap-10 md:gap-0 md:divide-x md:divide-black/10 px-5 md:px-10 py-16 md:py-[100px] border-b border-black/10">
+      <div class="md:px-8 lg:px-10 flex-1 max-w-[292px]">
+        <p class="mono-label text-olive mb-3">// velocity</p>
+        <p class="text-black stat-num text-[40px] sm:text-[44px] lg:text-[48px] leading-none mb-2">Up to <span class="text-lime">40%</span></p>
+        <p class="text-[#4a4a4a] text-[17px] lg:text-[20px] leading-[1.3]">Faster delivery cycles</p>
       </div>
-      <!-- Services -->
-      <div>
-        <h4 class="text-xs font-bold uppercase tracking-label text-white mb-4">Services</h4>
-        <ul class="space-y-2">
-          <li><a href="/services/ai-product-development" class="nav-link text-sm text-brand-muted cursor-pointer">AI Product Development</a></li>
-          <li><a href="/services/custom-software-engineering" class="nav-link text-sm text-brand-muted cursor-pointer">Custom Software</a></li>
-          <li><a href="/services/ux-ui-design" class="nav-link text-sm text-brand-muted cursor-pointer">UX/UI Design</a></li>
-          <li><a href="/services/nearshore-talent-solutions" class="nav-link text-sm text-brand-muted cursor-pointer">Nearshore Talent</a></li>
-        </ul>
+      <div class="md:px-8 lg:px-10 flex-1 max-w-[292px]">
+        <p class="mono-label text-olive mb-3">// innovation</p>
+        <p class="text-black stat-num text-[40px] sm:text-[44px] lg:text-[48px] leading-none mb-2"><span class="text-lime">3&times;</span> More</p>
+        <p class="text-[#4a4a4a] text-[17px] lg:text-[20px] leading-[1.3]">Design directions per sprint</p>
       </div>
-      <!-- Company -->
-      <div>
-        <h4 class="text-xs font-bold uppercase tracking-label text-white mb-4">Company</h4>
-        <ul class="space-y-2">
-          <li><a href="/about" class="nav-link text-sm text-brand-muted cursor-pointer">About</a></li>
-          <li><a href="/work" class="nav-link text-sm text-brand-muted cursor-pointer">Work</a></li>
-          <li><a href="/insights" class="nav-link text-sm text-brand-muted cursor-pointer">Insights</a></li>
-          <li><a href="/contact" class="nav-link text-sm text-brand-muted cursor-pointer">Contact</a></li>
-        </ul>
+      <div class="md:px-8 lg:px-10 flex-1 max-w-[292px]">
+        <p class="mono-label text-olive mb-3">// deployment</p>
+        <p class="text-black stat-num text-[40px] sm:text-[44px] lg:text-[48px] leading-none mb-2"><span class="text-lime">50%</span> Fewer</p>
+        <p class="text-[#4a4a4a] text-[17px] lg:text-[20px] leading-[1.3]">Post-launch defects</p>
       </div>
-      <!-- Offices -->
-      <div>
-        <h4 class="text-xs font-bold uppercase tracking-label text-white mb-4">Offices</h4>
-        <div class="space-y-3">
-          <div>
-            <div class="text-sm font-semibold text-white">Bentonville, AR</div>
-            <div class="text-xs text-brand-muted">United States Headquarters</div>
+    </div>
+  </section>
+
+  <!-- =========================================== -->
+  <!-- THE ACCELERATION LOOP -->
+  <!-- =========================================== -->
+  <section id="acceleration-loop" aria-label="The Metova Acceleration Loop" class="bg-white">
+    <div class="container-1280 flex flex-col gap-12 md:gap-20 px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col lg:flex-row gap-8 lg:gap-[120px] items-start">
+        <div class="flex-1 flex flex-col gap-4">
+          <p class="mono-label text-olive">// methodology // acceleration_loop</p>
+          <h2 class="text-black hero-md font-normal">
+            The Metova<br>Acceleration <span class="italic">Loop</span>
+          </h2>
+        </div>
+        <p class="lg:w-[440px] text-[17px] lg:text-[20px] leading-[1.3] text-black/50 lg:text-right">
+          Our AI-Accelerated Delivery&trade; system isn't a pipeline&mdash;it's a high-performance engine of continuous refinement.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <!-- Step 1 — expanded -->
+        <details open class="loop-card group bg-step1 rounded-lg">
+          <summary class="flex items-start">
+            <div class="flex-1 flex flex-col gap-8 md:gap-12 p-5 md:p-6 text-black">
+              <div class="flex items-center gap-4 sm:gap-8 text-[22px] sm:text-[28px] md:text-[36px]">
+                <span class="stat-num">01</span>
+                <svg class="arrow-icon shrink-0" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                <span>See it <span class="italic">first</span></span>
+              </div>
+              <p class="text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.3] max-w-[420px]">Generative brainstorming and multi-modal prototyping at 10x scale.</p>
+            </div>
+            <div class="hidden md:flex items-center justify-center self-stretch border-l border-black/10 px-20 lg:px-[140px]">
+              <a href="/services.html" aria-label="See it first — full service" class="text-black">
+                <svg class="arrow-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </summary>
+        </details>
+
+        <!-- Step 2 -->
+        <details class="loop-card group bg-step2 rounded-lg">
+          <summary class="flex items-center gap-4 p-5 md:p-6 text-black">
+            <span class="mono-label">02</span>
+            <span class="text-[20px] sm:text-[24px] md:text-[28px] leading-[1.2]">Build it <span class="italic">fast</span></span>
+          </summary>
+        </details>
+
+        <!-- Step 3 -->
+        <details class="loop-card group bg-step3 rounded-lg">
+          <summary class="flex items-center gap-4 p-5 md:p-6 text-black">
+            <span class="mono-label">03</span>
+            <span class="text-[20px] sm:text-[24px] md:text-[28px] leading-[1.2]">Ship it <span class="italic">clean</span></span>
+          </summary>
+        </details>
+
+        <!-- Step 4 -->
+        <details class="loop-card group bg-step4 rounded-lg">
+          <summary class="flex items-center gap-4 p-5 md:p-6 text-black">
+            <span class="mono-label">04</span>
+            <span class="text-[20px] sm:text-[24px] md:text-[28px] leading-[1.2]">Keep it <span class="italic">running</span></span>
+          </summary>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================== -->
+  <!-- CLIENT LOGOS -->
+  <!-- =========================================== -->
+  <section aria-label="Trusted by industry leaders" class="bg-clientbg">
+    <div class="container-1280 flex flex-col gap-8 md:gap-10 py-12 md:py-20 px-5 md:px-0">
+      <p class="mono-label text-center text-black/50">// trusted by industry leaders</p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 divide-x divide-y divide-black/10 border-y border-black/10">
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/3c7d9cec-667d-4c5b-88cd-039cbc2ad517" alt="Acxiom" class="max-h-7 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/6deec926-3107-48e6-88a1-a992ac940e54" alt="Boat Planet" class="max-h-7 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/a66476d0-2068-4d3d-8285-639546d2c76a" alt="Coulson Oil" class="max-h-7 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/2fb18f4e-d05d-46cf-b622-59a42f68dd71" alt="Eksplor" class="max-h-8 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/624770a2-d443-419a-95bf-52b37464a092" alt="Hudson Commons" class="max-h-9 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/8419fb6e-4cd9-421a-9da9-fd63ef6c92e8" alt="Innovator Health" class="max-h-10 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/181abb37-0f0a-457a-9a16-3a0faa6e553b" alt="Inuvo" class="max-h-9 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/9ad85f70-21a8-4456-9825-73269e4811c5" alt="Legendary Stakes" class="max-h-9 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/f41a92fb-d97b-4673-b600-553beb3b8608" alt="LiveOne" class="max-h-8 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/d7956ab3-5294-4cd0-9018-adf2e8f5b2b9" alt="Nimbal Health" class="max-h-5 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/ec47ad24-a10d-42cb-b9dc-34bfe4d344d5" alt="OffenderWatch" class="max-h-10 w-auto" />
+        </div>
+        <div class="logo-cell flex items-center justify-center h-[80px] md:h-[100px] p-4 sm:p-6 md:p-10 mix-blend-luminosity">
+          <img src="https://www.figma.com/api/mcp/asset/08291412-0851-4036-8b34-178c29ee53f7" alt="SETF" class="max-h-11 w-auto" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================== -->
+  <!-- CLIENT STATEMENT (Barwis) -->
+  <!-- =========================================== -->
+  <section aria-label="Featured client testimonial" class="bg-clientbg">
+    <div class="container-1280 flex flex-col lg:flex-row gap-10 lg:gap-20 items-start px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex-1 w-full flex items-center justify-center lg:px-[60px]">
+        <div class="client-photo-frame w-full max-w-[414px] rounded" role="img" aria-label="Mike Barwis portrait"></div>
+      </div>
+      <div class="flex-1 relative w-full">
+        <div class="rec-blur absolute -top-24 -left-20 w-[400px] sm:w-[700px] h-[400px] sm:h-[600px] pointer-events-none z-0" aria-hidden="true"></div>
+        <div class="relative z-10 flex flex-col gap-8 md:gap-10">
+          <blockquote class="text-black display leading-[1.1] font-normal">
+            &ldquo;Extremely smart, incredibly patient, and highly <span class="italic">attentive</span> professionals.&rdquo;
+          </blockquote>
+          <div class="flex flex-col md:flex-row gap-6 md:gap-8 lg:gap-[120px]">
+            <p class="mono-label text-black whitespace-nowrap">// about barwis</p>
+            <div class="flex-1 flex flex-col gap-6 md:gap-8">
+              <p class="text-black/50 text-[17px] lg:text-[20px] leading-[1.3]">Mike Barwis is an internationally renowned sports scientist, strength and conditioning coach, and the founder/CEO of the BARWIS family of companies.</p>
+              <a href="/work.html" class="btn-hover-primary inline-flex items-center gap-2.5 self-start bg-black text-white rounded-md px-4 py-2.5 text-[16px] md:text-[18px] cursor-pointer">
+                See Full Case Study
+                <svg class="arrow-icon" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
           </div>
-          <div>
-            <div class="text-sm font-semibold text-white">Guadalajara, MX</div>
-            <div class="text-xs text-brand-muted">Mexico Headquarters</div>
+          <div class="flex items-center justify-end gap-6">
+            <button aria-label="Previous testimonial" class="text-black/30 hover:text-black transition-colors cursor-pointer p-2">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </button>
+            <button aria-label="Next testimonial" class="text-black hover:text-olive transition-colors cursor-pointer p-2">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
           </div>
         </div>
       </div>
     </div>
-    <!-- Bottom bar -->
-    <div class="pt-8 border-t border-white/[0.1] flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-xs text-brand-muted">&copy; 2026 Metova, Inc. All rights reserved.</div>
-      <div class="flex items-center gap-6">
-        <a href="#" class="nav-link text-xs text-brand-muted cursor-pointer">Privacy Policy</a>
-        <a href="#" class="nav-link text-xs text-brand-muted cursor-pointer">Terms of Service</a>
+  </section>
+
+  <!-- =========================================== -->
+  <!-- MORE CLIENTS — Words about us -->
+  <!-- =========================================== -->
+  <section aria-label="Words about us" class="bg-paper">
+    <div class="container-1280 flex flex-col gap-10 md:gap-20 px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col lg:flex-row gap-8 lg:gap-[120px] items-start">
+        <h2 class="flex-1 text-black hero-xl font-normal">
+          Words<br>about <span class="italic">us</span>
+        </h2>
+        <div class="flex-1 flex flex-col gap-5 items-start lg:items-end">
+          <p class="mono-label text-black lg:text-right">
+            // Built more than 100+ CTO's<br class="hidden sm:inline">&amp; Product Managers
+          </p>
+          <div class="flex items-center justify-end gap-6 w-full">
+            <button aria-label="Previous" class="text-black/30 hover:text-black transition-colors cursor-pointer p-2">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </button>
+            <button aria-label="Next" class="text-black hover:text-olive transition-colors cursor-pointer p-2">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-0 border-r border-black/10">
+        <!-- Card 1: Dr. Darren Sommer -->
+        <article class="border-l border-black/10 flex flex-col gap-10 md:gap-20 px-6 md:px-[40px] lg:px-[60px] py-8 md:py-0">
+          <div class="w-full">
+            <div class="client-photo-frame w-full" role="img" aria-label="Dr. Darren Sommer portrait" style="background-image: url('https://www.figma.com/api/mcp/asset/1eb73393-0e73-41e0-9915-f95c23faf2e9');"></div>
+          </div>
+          <div class="flex flex-col gap-5 min-h-0 md:min-h-[272px]">
+            <p class="mono-label text-black/50">Dr. Darren Sommer · Founder &amp; CEO (2020)</p>
+            <div class="flex items-start gap-3 text-black text-[18px] md:text-[22px]">
+              <svg class="shrink-0 mt-1.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <p class="leading-[1.3]">&ldquo;The Metova team has been unbelievably <span class="italic">professional</span> to work w...&rdquo;</p>
+            </div>
+            <a href="/work.html" class="inline-flex items-center gap-2.5 text-black text-[16px] md:text-[18px] cursor-pointer hover:text-olive transition-colors">
+              <span class="underline">Innovator Health</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Cards 2-4: Placeholder -->
+        <article class="border-l border-black/10 flex flex-col gap-10 md:gap-20 px-6 md:px-[40px] lg:px-[60px] py-8 md:py-0">
+          <div class="w-full">
+            <div class="placeholder-frame w-full" role="img" aria-label="Client portrait placeholder"></div>
+          </div>
+          <div class="flex flex-col gap-5 min-h-0 md:min-h-[272px]">
+            <p class="mono-label text-black/50">{Company Leader} · {Title} (Year)</p>
+            <div class="flex items-start gap-3 text-black text-[18px] md:text-[22px]">
+              <svg class="shrink-0 mt-1.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <p class="leading-[1.3]">&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&rdquo;</p>
+            </div>
+            <a href="/work.html" class="inline-flex items-center gap-2.5 text-black text-[16px] md:text-[18px] cursor-pointer hover:text-olive transition-colors">
+              <span class="underline">{Company}</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="border-l border-black/10 flex flex-col gap-10 md:gap-20 px-6 md:px-[40px] lg:px-[60px] py-8 md:py-0">
+          <div class="w-full">
+            <div class="placeholder-frame w-full" role="img" aria-label="Client portrait placeholder"></div>
+          </div>
+          <div class="flex flex-col gap-5 min-h-0 md:min-h-[272px]">
+            <p class="mono-label text-black/50">{Company Leader} · {Title} (Year)</p>
+            <div class="flex items-start gap-3 text-black text-[18px] md:text-[22px]">
+              <svg class="shrink-0 mt-1.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <p class="leading-[1.3]">&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&rdquo;</p>
+            </div>
+            <a href="/work.html" class="inline-flex items-center gap-2.5 text-black text-[16px] md:text-[18px] cursor-pointer hover:text-olive transition-colors">
+              <span class="underline">{Company}</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="border-l border-black/10 flex flex-col gap-10 md:gap-20 px-6 md:px-[40px] lg:px-[60px] py-8 md:py-0">
+          <div class="w-full">
+            <div class="placeholder-frame w-full" role="img" aria-label="Client portrait placeholder"></div>
+          </div>
+          <div class="flex flex-col gap-5 min-h-0 md:min-h-[272px]">
+            <p class="mono-label text-black/50">{Company Leader} · {Title} (Year)</p>
+            <div class="flex items-start gap-3 text-black text-[18px] md:text-[22px]">
+              <svg class="shrink-0 mt-1.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <p class="leading-[1.3]">&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&rdquo;</p>
+            </div>
+            <a href="/work.html" class="inline-flex items-center gap-2.5 text-black text-[16px] md:text-[18px] cursor-pointer hover:text-olive transition-colors">
+              <span class="underline">{Company}</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
       </div>
     </div>
-  </div>
-</footer>
-</div><!-- end aurora wrapper -->
+  </section>
 
-<!-- External JS -->
-<script src="main.js" defer></script>
-<script type="module" src="keyring.mjs"></script>
+  <!-- =========================================== -->
+  <!-- FAQ — Still unsure? -->
+  <!-- =========================================== -->
+  <section aria-label="Frequently asked questions" class="bg-faqdark">
+    <div class="container-1280 flex flex-col gap-10 md:gap-20 px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col gap-3">
+        <p class="mono-label text-lime">// questions</p>
+        <h2 class="text-paper hero-md font-normal">
+          Still<br><span class="italic">unsure</span>?
+        </h2>
+      </div>
 
+      <div class="flex flex-col">
+        <!-- Question 1 — collapsed -->
+        <details class="group border-t border-paper/30">
+          <summary class="flex items-center gap-4 md:gap-8 p-4 md:p-5 text-paper">
+            <svg class="shrink-0 transition-transform duration-200 group-open:rotate-90" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            <span class="text-[18px] sm:text-[22px] md:text-[28px] leading-[1.25]">Why should I partner with Metova?</span>
+          </summary>
+          <div class="px-5 pb-8 text-paper/70 text-[18px] leading-[1.5] max-w-3xl">
+            We combine senior engineering talent with AI tooling to deliver faster without sacrificing judgment.
+          </div>
+        </details>
+
+        <!-- Question 2 — expanded by default -->
+        <details open class="group border-t border-paper/30">
+          <summary class="flex items-center gap-4 md:gap-8 p-4 md:p-5 text-paper">
+            <svg class="shrink-0 transition-transform duration-200 group-open:rotate-90" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            <span class="text-[18px] sm:text-[22px] md:text-[28px] leading-[1.25]">Human guidance VS AI agents.</span>
+          </summary>
+          <div class="mt-4 mb-4 bg-white/[0.08] rounded-xl p-6 md:p-10 flex flex-col lg:flex-row gap-8 md:gap-12">
+            <div class="flex-1 flex flex-col justify-between gap-8 self-stretch">
+              <svg width="41" height="32" viewBox="0 0 41 32" fill="none" aria-hidden="true">
+                <path d="M0 32V16C0 7.163 7.163 0 16 0v8c-4.418 0-8 3.582-8 8v2h8v14H0zm22 0V16c0-8.837 7.163-16 16-16v8c-4.418 0-8 3.582-8 8v2h8v14H22z" fill="#baeb42"/>
+              </svg>
+              <div class="flex flex-col gap-5 text-paper">
+                <div class="flex items-start gap-3 text-[28px] md:text-[36px] leading-none">
+                  <svg class="shrink-0 mt-2" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  <p>We're experts who build.<br>AI just makes us faster.</p>
+                </div>
+                <p class="text-[20px] leading-[1.2] max-w-[375px]">
+                  Metova is a team of real experts who solve real problems &mdash; we just happen to move a lot faster because AI works alongside us, not instead of us.
+                </p>
+              </div>
+            </div>
+            <div class="flex-1 flex flex-col gap-8 self-stretch text-paper">
+              <p class="text-[20px] leading-[1.2]">
+                Metova brings senior talent who already know your problem space &mdash; AI just removed the speed limit. When you work with us, experts own your project from day one. The AI handles the heavy lifting so our team stays focused on the decisions that actually matter to your business.
+              </p>
+              <ul class="flex flex-col gap-2 text-[20px] leading-[1.2]">
+                <li class="flex items-center gap-2">
+                  <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  <span><strong class="font-bold">People first.</strong> We understand your problem before anything gets built.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  <span><strong class="font-bold">We own it.</strong> Every decision has a human behind it. No black boxes.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  <span><strong class="font-bold">AI is our tool, not your risk.</strong> We point it. We validate it. We deliver.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg class="shrink-0 mt-1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  <span><strong class="font-semibold">Judgment with velocity.</strong> Understanding what to build matters everything.</span>
+                </li>
+              </ul>
+              <p class="text-[20px] leading-[1.2]">Experts with AI beat. Every time.</p>
+              <a href="/work.html" class="btn-hover-light inline-flex items-center gap-2.5 self-start bg-white text-black rounded-md px-4 py-2.5 text-[20px] cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime">
+                See the case studies
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+        </details>
+
+        <!-- Question 3 -->
+        <details class="group border-t border-paper/30">
+          <summary class="flex items-center gap-4 md:gap-8 p-4 md:p-5 text-paper">
+            <svg class="shrink-0 transition-transform duration-200 group-open:rotate-90" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            <span class="text-[18px] sm:text-[22px] md:text-[28px] leading-[1.25]">What makes your development process different from others using AI?</span>
+          </summary>
+          <div class="px-5 pb-8 text-paper/70 text-[18px] leading-[1.5] max-w-3xl">
+            Our AI-Accelerated Delivery&trade; loop pairs senior engineers with generative tooling across design, build, QA, and ops.
+          </div>
+        </details>
+
+        <!-- Question 4 -->
+        <details class="group border-t border-b border-paper/30">
+          <summary class="flex items-center gap-4 md:gap-8 p-4 md:p-5 text-paper">
+            <svg class="shrink-0 transition-transform duration-200 group-open:rotate-90" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            <span class="text-[18px] sm:text-[22px] md:text-[28px] leading-[1.25]">Can I get a long-term partner?</span>
+          </summary>
+          <div class="px-5 pb-8 text-paper/70 text-[18px] leading-[1.5] max-w-3xl">
+            Yes &mdash; most of our engagements run multi-year as embedded engineering partners.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================== -->
+  <!-- CTA SECTION -->
+  <!-- =========================================== -->
+  <section aria-label="Call to action" class="relative overflow-hidden cta-bg-img">
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-paper pointer-events-none" style="background: linear-gradient(to bottom, rgba(248,248,248,0) 30%, #f8f8f8 100%);"></div>
+    <div class="container-1280 relative flex flex-col gap-24 md:gap-40 lg:gap-[220px] px-5 md:px-10 py-12 md:py-[60px] min-h-[420px] md:min-h-[520px]">
+      <div class="flex flex-col lg:flex-row gap-8 lg:gap-[120px] items-start lg:items-end justify-end">
+        <h2 class="text-black hero-xl tracking-hero font-normal">
+          Bet on <span class="italic">expertise</span>.<br>
+          <span class="underline">Cut the timeline.</span>
+        </h2>
+        <div class="flex-1 flex flex-col gap-4 items-start lg:items-end">
+          <p class="text-black/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3] lg:text-right">Let's chat human to human.</p>
+          <a href="/contact.html" class="btn-hover-primary inline-flex items-center gap-2.5 bg-black text-white rounded-md px-4 py-2.5 text-[16px] md:text-[18px] cursor-pointer">
+            Schedule a Speed Audit
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="flex items-start">
+        <div class="flex items-center justify-center p-2 border-y border-l border-black/20 size-[58px]">
+          <img src="https://www.figma.com/api/mcp/asset/d2837045-724f-4b0d-9119-7c66a5440f4c" alt="Clutch" class="size-9 object-contain mix-blend-multiply" />
+        </div>
+        <div class="flex flex-col gap-1 border border-black/20 p-2">
+          <div class="flex items-center gap-1 justify-end">
+            <span class="text-[16px] leading-[1.2] text-black/50"><span class="text-black">4.8</span>/5</span>
+            <span class="text-[16px] leading-[1.2] text-[#e62415]" aria-label="5 out of 5 stars">★★★★★</span>
+          </div>
+          <p class="text-black/50 text-[16px] leading-[1.2]">impartial reviews on <span class="text-black">clutch.co</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================== -->
+  <!-- FOOTER -->
+  <!-- =========================================== -->
+  <footer class="bg-black">
+    <div class="container-1280 flex flex-col gap-10 px-5 md:px-10 pt-16 md:pt-[100px] pb-5">
+      <div class="flex flex-col lg:flex-row gap-10 md:gap-16 pb-10 border-b border-white/10">
+        <div class="flex-1 flex flex-col gap-6 md:gap-8">
+          <p class="text-paper/60 text-[17px] md:text-[20px] leading-[1.3]">
+            AI-Accelerated Engineering for companies that won't wait quarters to see results.
+          </p>
+          <p class="mono text-lime text-[14px]">&copy; 2027 METOVA</p>
+        </div>
+        <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
+          <p class="font-bold leading-none">AI-Accelerated Delivery&trade;</p>
+          <a href="/services.html#ux" class="nav-link leading-none">Generative UX Design</a>
+          <a href="/services.html#coding" class="nav-link leading-none">AI-Assisted Coding</a>
+          <a href="/services.html#qa" class="nav-link leading-none">Automated AI / Human Supervised QA</a>
+          <a href="/services.html#bugs" class="nav-link leading-none">Intelligent Bug Resolution</a>
+        </div>
+        <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
+          <p class="font-bold leading-none">Case studies</p>
+          <a href="/work.html" class="nav-link leading-none">{Case 1}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 2}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 3}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 4}</a>
+        </div>
+      </div>
+      <div class="flex flex-col lg:flex-row gap-4 md:gap-8 items-start lg:items-center justify-between pb-10">
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-5 w-auto" />
+        <p class="mono text-paper/25 text-[12px] leading-none tracking-[0.1em] uppercase">&copy; 2027 Metova. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/site.js"></script>
 </body>
 </html>

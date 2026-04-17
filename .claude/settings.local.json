@@ -21,7 +21,12 @@
       "Bash(python3 .claude/skills/ui-ux-pro-max/scripts/search.py \"layout responsive form\" --stack html-tailwind)",
       "Bash(node screenshot.mjs http://localhost:3000/services services-v1)",
       "Bash(node -e \":*)",
-      "Bash(NODE_PATH=/usr/local/lib/node_modules node -e \":*)"
+      "Bash(NODE_PATH=/usr/local/lib/node_modules node -e \":*)",
+      "Read(//private/tmp/anthropic-skills/skills/frontend-design/**)",
+      "Read(//private/tmp/anthropic-skills/skills/pdf/**)",
+      "Bash(mkdir -p ~/.claude/skills)",
+      "Bash(cp -r /tmp/anthropic-skills/skills/* ~/.claude/skills/)",
+      "Read(//Users/hectormarin/.claude/**)"
     ]
   }
 }

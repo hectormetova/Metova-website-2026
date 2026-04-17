@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-Accelerated Delivery&trade; | Metova</title>
+<meta name="description" content="Metova's AI-Accelerated Delivery™ — a multi-threaded engineering methodology compressing 12-month roadmaps into 16-week sprints.">
+<link rel="canonical" href="https://metova.com/ai-accelerated-delivery.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI-Accelerated Delivery™ | Metova">
+<meta property="og:description" content="Four engines running in a synchronized loop: Generative UX, AI-Assisted Coding, Autonomous QA, Intelligent Bug Resolution.">
+<meta property="og:url" content="https://metova.com/ai-accelerated-delivery.html">
+<meta property="og:site_name" content="Metova">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        lime: '#baeb42',
+        olive: '#6e8f12',
+        paper: '#f8f8f8',
+        ink: '#0a0a0a',
+        darkbg: '#2e2e2e',
+        engine1: '#ffc46a',
+        engine2: '#8cd5fe',
+        engine3: '#b5b5ff',
+        engine4: '#e8affe',
+        section4bg: '#f0f9e6'
+      },
+      fontFamily: { brand: ['"Geist"', 'system-ui', 'sans-serif'] },
+      letterSpacing: { hero: '-0.0375em' }
+    }
+  }
+}
+</script>
+
+<style>
+  html, body { font-family: 'Geist', system-ui, sans-serif; background: #f8f8f8; }
+  .container-1280 { max-width: 1280px; margin-inline: auto; }
+  .hero-mockup {
+    background-image:
+      linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.78)),
+      url('https://www.figma.com/api/mcp/asset/21ccf36f-dde9-40bc-aa58-1f70ef633d37');
+    background-size: cover;
+    background-position: center;
+  }
+  .radial-glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 600px 500px at 10% 10%, rgba(186,235,66,0.14), transparent 60%),
+      radial-gradient(ellipse 450px 400px at 40% 15%, rgba(186,235,66,0.10), transparent 60%),
+      radial-gradient(ellipse 450px 500px at 85% 15%, rgba(186,235,66,0.14), transparent 60%),
+      radial-gradient(ellipse 450px 380px at 60% 20%, rgba(186,235,66,0.10), transparent 60%);
+    mix-blend-mode: screen;
+  }
+  .cta-glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 600px 500px at 10% 80%, rgba(186,235,66,0.14), transparent 60%),
+      radial-gradient(ellipse 450px 400px at 40% 85%, rgba(186,235,66,0.10), transparent 60%),
+      radial-gradient(ellipse 450px 500px at 85% 85%, rgba(186,235,66,0.14), transparent 60%),
+      radial-gradient(ellipse 450px 380px at 60% 80%, rgba(186,235,66,0.10), transparent 60%);
+    mix-blend-mode: screen;
+  }
+  .engine-image-overlay {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 440px;
+    background-size: cover;
+    background-position: center;
+  }
+  .engine-image-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+  }
+  .engine-image-overlay > * { position: relative; z-index: 1; }
+  .nav-link { transition: color 200ms ease; }
+  .nav-link:hover { color: #baeb42; }
+  .btn-hover-primary { transition: background-color 200ms ease; }
+  .btn-hover-primary:hover { background-color: #1a1a1a; }
+  .btn-hover-light { transition: background-color 200ms ease; }
+  .btn-hover-light:hover { background-color: #e6e6e6; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body class="bg-paper text-ink antialiased">
+
+  <!-- NOISE -->
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav data-nav-root class="absolute top-0 left-0 right-0 z-50">
+    <div class="container-1280 flex items-center gap-4 sm:gap-8 px-5 md:px-10 py-5">
+      <a href="/index.html" class="flex-1 flex items-center" aria-label="Metova home">
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
+      </a>
+      <ul class="nav-desktop items-center gap-5 text-paper text-base">
+        <li><a href="/ai-accelerated-delivery.html" class="text-lime border-b border-lime pb-1">AI-Accelerated Delivery&trade;</a></li>
+        <li><a href="/services.html" class="nav-link">Services</a></li>
+        <li><a href="/work.html" class="nav-link">Case studies</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/insights.html" class="nav-link">Insights</a></li>
+      </ul>
+      <div class="flex-1 flex justify-end items-center gap-2">
+        <a href="/contact.html" class="nav-desktop btn-hover-light items-center gap-2.5 bg-white text-black rounded-md px-4 py-2.5 text-[16px] xl:text-[18px] cursor-pointer">
+          Schedule a Speed Audit
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <button type="button" class="hamburger nav-mobile-btn" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" data-mobile-nav aria-hidden="true">
+    <div class="mobile-menu-header">
+      <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 w-auto" />
+      <button type="button" class="hamburger" aria-label="Close menu" data-mobile-nav-close>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="/ai-accelerated-delivery.html">AI-Accelerated Delivery&trade;</a>
+      <a href="/services.html">Services</a>
+      <a href="/work.html">Case studies</a>
+      <a href="/about.html">About</a>
+      <a href="/insights.html">Insights</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="/contact.html" class="mobile-menu-cta">
+        Schedule a Speed Audit
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section aria-label="Hero" class="relative w-full hero-mockup overflow-hidden">
+    <div class="radial-glow"></div>
+    <div class="container-1280 relative flex flex-col gap-10 md:gap-16 lg:gap-20 px-5 md:px-10 pt-32 md:pt-40 pb-10 min-h-[640px] md:min-h-[760px]">
+      <div class="flex flex-col gap-5">
+        <p class="mono-label text-lime reveal reveal-1">// engine_system / delivery_methodology</p>
+        <h1 class="text-lime hero-xl tracking-hero">
+          <span class="block reveal reveal-2">AI-</span>
+          <span class="block reveal reveal-3">Accelerated</span>
+          <span class="block reveal reveal-4"><span class="italic">Delivery</span>&trade;</span>
+        </h1>
+        <p class="text-paper text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.3] max-w-[597px] reveal reveal-5">
+          A multi-threaded engineering methodology where Generative UX, AI-Assisted Coding, and Autonomous QA run in a synchronized loop, compressing 12-month roadmaps into 16-week sprints.
+        </p>
+      </div>
+
+      <div class="bg-white/[0.08] rounded-lg p-6 md:p-10 flex flex-col lg:flex-row gap-6 md:gap-8 lg:gap-20 items-start">
+        <h2 class="text-paper text-[22px] md:text-[28px] leading-[1.2] whitespace-nowrap">The <span class="italic">Parallel</span> Reality</h2>
+        <p class="flex-1 text-paper/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3]">
+          Traditional development is linear. At Metova, all four engines run in a high-frequency
+          <a href="#engine-1" class="text-lime underline">Generative UX Engine</a>
+          iterates on a feature, the
+          <a href="#engine-2" class="text-lime underline">Neural Code Engine</a>
+          pre-scaffolds the logic, and the
+          <a href="#engine-3" class="text-lime underline">Autonomous QA Engine</a>
+          drafts test suites against the evolving spec. This is not faster work; it is a fundamental shift in technical physics.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE 01: DESIGN -->
+  <section id="engine-1" aria-label="Engine 01: Design" class="bg-white">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col gap-5">
+        <p class="mono-label text-olive">// engine_01 / design</p>
+        <h2 class="text-black hero-md">Generative UX <span class="italic">Design</span></h2>
+        <p class="text-black/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3]">
+          We leverage custom LLM interfaces to bridge the gap between abstract requirements and high-fidelity prototypes. Our generative system translates user stories directly into functional Figma layouts, allowing designers to focus on high-level heuristic optimization.
+        </p>
+        <div class="bg-engine1 rounded-lg p-5 flex items-center gap-10 self-start">
+          <span class="stat-num text-black text-[36px] leading-none">400%</span>
+          <p class="text-black/50 text-[16px] md:text-[18px] leading-[1.25]">Increase in iteration<br>cycles per sprint</p>
+        </div>
+      </div>
+      <div class="engine-image-overlay flex items-end justify-end p-10" style="background-image: url('https://www.figma.com/api/mcp/asset/cd153d86-a085-46c3-a33e-74983f5a6a25');">
+        <div class="relative z-10 bg-paper border border-lime rounded-lg px-8 py-5 shadow-[0_25px_50px_rgba(0,0,0,0.25)]">
+          <p class="text-black text-[16px] leading-5 tracking-[-0.16px]">AI-Enhanced Prototyping</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE 02: CODING -->
+  <section id="engine-2" aria-label="Engine 02: Coding" class="bg-paper">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="engine-image-overlay flex items-end justify-start p-10 lg:order-1 order-2" style="background-image: url('https://www.figma.com/api/mcp/asset/c86ff3e4-ccf4-4c4b-9cbf-61494241bd0c');">
+        <div class="relative z-10 bg-paper border border-lime rounded-lg px-8 py-5 shadow-[0_25px_50px_rgba(0,0,0,0.25)]">
+          <p class="text-black text-[16px] leading-5 tracking-[-0.16px]">&lt;neural_logic_active&gt;</p>
+        </div>
+      </div>
+      <div class="flex flex-col gap-5 lg:order-2 order-1">
+        <p class="mono-label text-olive">// engine_02 / neural</p>
+        <h2 class="text-black hero-md">AI-Assisted <span class="italic">Coding</span></h2>
+        <p class="text-black/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3]">
+          Metova engineers utilize enterprise-grade neural coding environments. This isn't just auto-complete; it's deep-context codebase synthesis. AI acts as a pair-programmer, handling architectural patterns and boilerplate.
+        </p>
+        <div class="bg-engine2 rounded-lg p-5 flex items-center gap-10 self-start">
+          <span class="stat-num text-black text-[36px] leading-none">65%</span>
+          <p class="text-black/50 text-[16px] md:text-[18px] leading-[1.25]">Reduction in boilerplate<br>development time</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE 03: QA -->
+  <section id="engine-3" aria-label="Engine 03: Validation" class="bg-white">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="flex flex-col gap-5">
+        <p class="mono-label text-olive">// engine_03 / validation</p>
+        <h2 class="text-black hero-md">Supervised AI <span class="italic">QA</span></h2>
+        <p class="text-black/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3]">
+          We replace static test cases with dynamic AI agents that explore your application like a human user would, identifying visual regressions, logic breaks, and performance dips in real-time as code is committed.
+        </p>
+        <div class="bg-engine3 rounded-lg p-5 flex items-center gap-10 self-start">
+          <span class="stat-num text-black text-[36px] leading-none">99%</span>
+          <p class="text-black/50 text-[16px] md:text-[18px] leading-[1.25]">Critical bug detection<br>pre-deployment</p>
+        </div>
+      </div>
+      <div class="engine-image-overlay flex items-end justify-end p-10" style="background-image: url('https://www.figma.com/api/mcp/asset/328b94ea-0f17-417d-b00b-fc56de46ab6c');">
+        <div class="relative z-10 bg-paper border border-lime rounded-lg px-8 py-5 shadow-[0_25px_50px_rgba(0,0,0,0.25)]">
+          <p class="text-black text-[16px] leading-5 tracking-[-0.16px]">Automated Regression</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE 04: BUGS -->
+  <section id="engine-4" aria-label="Engine 04: Resilience" class="bg-section4bg">
+    <div class="container-1280 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center px-5 md:px-10 py-16 md:py-[100px]">
+      <div class="engine-image-overlay flex items-end justify-start p-10 lg:order-1 order-2" style="background-image: url('https://www.figma.com/api/mcp/asset/00d10d12-f875-49eb-a7b2-08211a5d002f');">
+        <div class="relative z-10 bg-paper border border-lime rounded-lg px-8 py-5 shadow-[0_25px_50px_rgba(0,0,0,0.25)]">
+          <p class="text-black text-[16px] leading-5 tracking-[-0.16px]">Legacy Modernization</p>
+        </div>
+      </div>
+      <div class="flex flex-col gap-5 lg:order-2 order-1">
+        <p class="mono-label text-olive">// engine_04 / resilience</p>
+        <h2 class="text-black hero-md">Intelligent Bug <span class="italic">Resolution</span></h2>
+        <p class="text-black/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3]">
+          When an anomaly is detected, our self-healing agents analyze the stack trace, identify the offending line of code, and propose a pull request with the fix instantly.
+        </p>
+        <div class="bg-engine4 rounded-lg p-5 flex items-center gap-10 self-start">
+          <span class="stat-num text-black text-[36px] leading-none">2hr</span>
+          <p class="text-black/50 text-[16px] md:text-[18px] leading-[1.25]">Average MTTF<br>(Mean Time To Fix)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section aria-label="State of AI-Accelerated Delivery Report" class="relative bg-darkbg overflow-hidden">
+    <div class="cta-glow"></div>
+    <div class="container-1280 relative flex flex-col gap-5 px-5 md:px-10 py-16 md:py-[60px] min-h-[360px] md:min-h-[424px] justify-center">
+      <p class="mono-label text-olive">// technical_research</p>
+      <h2 class="text-paper hero-md">
+        State of AI-Accelerated<br><span class="italic">Delivery</span> Report
+      </h2>
+      <p class="text-paper/50 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.3] max-w-3xl">
+        Download our internal engineering study on the impact of LLM integration across the enterprise SDLC.
+      </p>
+      <form class="flex flex-col sm:flex-row items-stretch max-w-[540px] gap-2 sm:gap-0" onsubmit="event.preventDefault();">
+        <label class="sr-only" for="report-email">Business email address</label>
+        <input id="report-email" type="email" required placeholder="Business Email Address" class="flex-1 bg-white border border-[#e2e0e0] rounded-lg sm:rounded-l-lg sm:rounded-r-none px-5 py-4 text-[16px] md:text-[18px] text-black placeholder:text-black/40 focus:outline focus:outline-2 focus:outline-lime focus:outline-offset-0" />
+        <button type="submit" class="btn-hover-primary bg-black text-white rounded-lg sm:rounded-l-none sm:rounded-r-lg px-5 py-4 text-[16px] md:text-[18px] whitespace-nowrap cursor-pointer">Access Report</button>
+      </form>
+      <p class="mono text-paper/40 text-[11px] tracking-[0.14em] uppercase leading-none">Metova Privacy Policy Applies. Enterprise Access Only.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black">
+    <div class="container-1280 flex flex-col gap-10 px-5 md:px-10 pt-16 md:pt-[100px] pb-5">
+      <div class="flex flex-col lg:flex-row gap-10 md:gap-16 pb-10 border-b border-white/10">
+        <div class="flex-1 flex flex-col gap-6 md:gap-8">
+          <p class="text-paper/60 text-[17px] md:text-[20px] leading-[1.3]">AI-Accelerated Engineering for companies that won't wait quarters to see results.</p>
+          <p class="mono text-lime text-[14px]">&copy; 2027 METOVA</p>
+        </div>
+        <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
+          <p class="font-bold leading-none">AI-Accelerated Delivery&trade;</p>
+          <a href="#engine-1" class="nav-link leading-none">Generative UX Design</a>
+          <a href="#engine-2" class="nav-link leading-none">AI-Assisted Coding</a>
+          <a href="#engine-3" class="nav-link leading-none">Automated AI / Human Supervised QA</a>
+          <a href="#engine-4" class="nav-link leading-none">Intelligent Bug Resolution</a>
+        </div>
+        <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
+          <p class="font-bold leading-none">Case studies</p>
+          <a href="/work.html" class="nav-link leading-none">{Case 1}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 2}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 3}</a>
+          <a href="/work.html" class="nav-link leading-none">{Case 4}</a>
+        </div>
+      </div>
+      <div class="flex flex-col lg:flex-row gap-4 md:gap-8 items-start lg:items-center justify-between pb-10">
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-5 w-auto" />
+        <p class="mono text-paper/25 text-[12px] tracking-[0.1em] uppercase leading-none">&copy; 2027 Metova. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/site.js"></script>
+</body>
+</html>

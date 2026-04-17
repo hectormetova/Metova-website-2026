@@ -1,0 +1,203 @@
+/* ========================================================================== */
+/* Metova — Shared site styles                                                  */
+/* Loaded on every page; pairs with site.js and per-page Tailwind config        */
+/* ========================================================================== */
+
+:root {
+  --lime: #baeb42;
+  --olive: #6e8f12;
+  --paper: #f8f8f8;
+  --ink: #0a0a0a;
+  --darkbg: #2e2e2e;
+}
+
+/* --- Base ------------------------------------------------------------------ */
+html, body { overflow-x: hidden; }
+body { min-width: 320px; }
+img, svg { max-width: 100%; }
+
+/* --- Editorial & mono accents --------------------------------------------- */
+.italic {
+  font-style: italic;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+  text-decoration-thickness: 0.06em;
+}
+.mono, .mono-label {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-feature-settings: 'tnum' 1, 'zero' 1;
+}
+.mono-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.stat-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-feature-settings: 'tnum' 1, 'zero' 1;
+  letter-spacing: -0.02em;
+}
+
+/* --- Noise overlay (performance: fixed GPU layer, very low opacity) -------- */
+.noise-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* --- Hero headline reveal -------------------------------------------------- */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(28px); filter: blur(6px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+.reveal {
+  opacity: 0;
+  animation: rise-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+.reveal-1 { animation-delay: 80ms; }
+.reveal-2 { animation-delay: 220ms; }
+.reveal-3 { animation-delay: 360ms; }
+.reveal-4 { animation-delay: 500ms; }
+.reveal-5 { animation-delay: 640ms; }
+
+/* --- Telemetry hairline (thin border + corner marker) --------------------- */
+.telemetry-frame {
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 28px;
+}
+.telemetry-frame.on-light { border-color: rgba(0,0,0,0.08); }
+.telemetry-corner {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: currentColor;
+  opacity: 0.45;
+}
+
+/* --- Mobile menu ---------------------------------------------------------- */
+.nav-desktop { display: flex; }
+.nav-mobile-btn { display: none; }
+@media (max-width: 1023px) {
+  .nav-desktop { display: none !important; }
+  .nav-mobile-btn { display: inline-flex; }
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(10,10,10,0.98);
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-12px);
+  transition: opacity 260ms ease, transform 320ms cubic-bezier(0.2,0.8,0.2,1), visibility 0s linear 320ms;
+}
+.mobile-menu.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition: opacity 260ms ease, transform 320ms cubic-bezier(0.2,0.8,0.2,1), visibility 0s;
+}
+.mobile-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 48px;
+}
+.mobile-menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.mobile-menu a {
+  color: var(--paper);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  transition: color 200ms ease, padding-left 200ms ease;
+}
+.mobile-menu a:hover,
+.mobile-menu a:focus-visible {
+  color: var(--lime);
+  padding-left: 8px;
+}
+.mobile-menu-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 24px;
+}
+.mobile-menu-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--lime);
+  color: var(--ink);
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* --- Nav hamburger icon --------------------------------------------------- */
+.hamburger {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--paper);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 200ms ease;
+}
+.hamburger:hover { background: rgba(255,255,255,0.08); }
+.hamburger svg { display: block; }
+.hamburger.on-light { color: var(--ink); }
+.hamburger.on-light:hover { background: rgba(0,0,0,0.05); }
+
+/* --- Utilities ------------------------------------------------------------ */
+.no-scroll { overflow: hidden !important; }
+
+/* --- Focus states --------------------------------------------------------- */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* --- Reduced motion ------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; filter: none; }
+}
+
+/* --- Responsive typography helpers --------------------------------------- */
+/* Give consistent fluid scale for hero headings when used */
+.hero-xl   { font-size: clamp(40px, 8vw, 80px); line-height: 1; letter-spacing: -0.0375em; }
+.hero-lg   { font-size: clamp(36px, 6.5vw, 64px); line-height: 1.05; letter-spacing: -0.03em; }
+.hero-md   { font-size: clamp(32px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.025em; }
+.display   { font-size: clamp(28px, 4vw, 48px); line-height: 1.1; letter-spacing: -0.02em; }
