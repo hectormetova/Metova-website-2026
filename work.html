@@ -41,7 +41,6 @@ tailwind.config = {
   .container-1280 { max-width: 1280px; margin-inline: auto; }
   .nav-link { transition: color 200ms ease; }
   .nav-link:hover { color: #baeb42; }
-  [data-nav-root] .nav-link:hover { color: #6e8f12; }
   .btn-hover-primary { transition: background-color 200ms ease; }
   .btn-hover-primary:hover { background-color: #1a1a1a; }
   .btn-hover-light { transition: background-color 200ms ease; }
@@ -89,24 +88,24 @@ tailwind.config = {
   <div class="noise-layer" aria-hidden="true"></div>
 
   <!-- NAV -->
-  <nav data-nav-root class="sticky top-0 left-0 right-0 z-50 bg-paper/80 backdrop-blur border-b border-black/8">
+  <nav data-nav-root class="sticky top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur">
     <div class="container-1280 flex items-center gap-4 sm:gap-8 px-5 md:px-10 py-5">
       <a href="/index.html" class="flex-1 flex items-center" aria-label="Metova home">
-        <img src="brand_assets/Metova_Logo_Dark.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
+        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
       </a>
-      <ul class="nav-desktop items-center gap-5 text-black text-base">
+      <ul class="nav-desktop items-center gap-5 text-paper text-base">
         <li><a href="/ai-accelerated-delivery.html" class="nav-link">AI-Accelerated Delivery&trade;</a></li>
         <li><a href="/services.html" class="nav-link">Services</a></li>
-        <li><a href="/work.html" class="text-olive border-b border-olive pb-1">Case studies</a></li>
+        <li><a href="/work.html" class="text-lime border-b border-lime pb-1">Case studies</a></li>
         <li><a href="/about.html" class="nav-link">About</a></li>
         <li><a href="/insights.html" class="nav-link">Insights</a></li>
       </ul>
       <div class="flex-1 flex justify-end items-center gap-2">
-        <a href="/contact.html" class="nav-desktop btn-hover-primary items-center gap-2.5 bg-black text-white rounded-md px-4 py-2.5 text-[16px] xl:text-[18px] cursor-pointer">
+        <a href="/contact.html" class="nav-desktop btn-hover-light items-center gap-2.5 bg-white text-black rounded-md px-4 py-2.5 text-[16px] xl:text-[18px] cursor-pointer">
           Schedule a Speed Audit
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
-        <button type="button" class="hamburger nav-mobile-btn on-light" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
+        <button type="button" class="hamburger nav-mobile-btn" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
