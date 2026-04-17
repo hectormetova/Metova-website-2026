@@ -3,12 +3,53 @@
 /* Loaded on every page; pairs with site.js and per-page Tailwind config        */
 /* ========================================================================== */
 
+/* ==========================================================================
+   MASTER TOKENS — see design-system/MASTER.md §2
+   Every page reads from these. Do not invent new values per-page.
+   ========================================================================== */
 :root {
-  --lime: #baeb42;
-  --olive: #6e8f12;
-  --paper: #f8f8f8;
-  --ink: #0a0a0a;
-  --darkbg: #2e2e2e;
+  /* Brand */
+  --lime:         #BAEB42;
+  --lime-soft:    #F0F9E6;
+  --lime-soft-2: #EAF6D3;
+  --olive:        #6E8F12;
+
+  /* Surfaces — paper (default) */
+  --paper:        #F8F8F8;
+  --paper-raised: #FFFFFF;
+  --paper-sunk:   #EEEEEE;
+
+  /* Ink text */
+  --ink:          #0A0A0A;
+  --ink-2:        #3A3A3A;
+  --ink-3:        #6B6B6B;
+  --ink-disabled: #B5B5B5;
+
+  /* Hairlines */
+  --hairline:        rgba(10,10,10,0.08);
+  --hairline-strong: rgba(10,10,10,0.16);
+
+  /* Surfaces — ink band */
+  --ink-bg:       #0A0A0A;
+  --ink-bg-2:     #141414;
+  --paper-on-ink: #F8F8F8;
+  --ink-hairline: rgba(248,248,248,0.10);
+
+  /* Status / data (IoT, cyber, cloud, AI service content) */
+  --status-info: #3B82F6;
+  --status-ok:   #10B981;
+  --status-warn: #F59E0B;
+  --status-crit: #DC2626;
+
+  /* Elevation */
+  --shadow-1: 0 1px 2px rgba(10,10,10,0.04), 0 2px 6px rgba(10,10,10,0.04);
+  --shadow-2: 0 4px 12px -4px rgba(10,10,10,0.08), 0 8px 20px -8px rgba(10,10,10,0.06);
+  --shadow-3: 0 10px 30px -12px rgba(10,10,10,0.12), 0 20px 40px -20px rgba(10,10,10,0.08);
+  --shadow-lime: 0 20px 40px -16px rgba(110,143,18,0.18);
+
+  /* Legacy alias — kept so existing Tailwind classes like `bg-darkbg` resolve.
+     New code should use --ink-bg or --ink-bg-2 instead. */
+  --darkbg: #2E2E2E;
 }
 
 /* --- Base ------------------------------------------------------------------ */
@@ -201,3 +242,219 @@ button:focus-visible {
 .hero-lg   { font-size: clamp(36px, 6.5vw, 64px); line-height: 1.05; letter-spacing: -0.03em; }
 .hero-md   { font-size: clamp(32px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.025em; }
 .display   { font-size: clamp(28px, 4vw, 48px); line-height: 1.1; letter-spacing: -0.02em; }
+
+/* ==========================================================================
+   SURFACES — see design-system/MASTER.md §3
+   ========================================================================== */
+.surface-paper        { background: var(--paper);        color: var(--ink); }
+.surface-paper-raised { background: var(--paper-raised); color: var(--ink); }
+.surface-paper-sunk   { background: var(--paper-sunk);   color: var(--ink); }
+
+.dark-section {
+  background: var(--ink-bg);
+  color: var(--paper-on-ink);
+}
+.dark-section a { color: var(--paper-on-ink); }
+.dark-section .nav-link:hover { color: var(--lime); }
+/* Hide the global noise layer inside ink bands — overlay blend muddies near-black */
+.dark-section ~ .noise-layer,
+.dark-section .noise-layer { display: none; }
+
+/* ==========================================================================
+   BUTTONS — see design-system/MASTER.md §4.1
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: 'Geist', system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+.btn svg { width: 12px; height: 12px; flex-shrink: 0; }
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper-on-ink);
+}
+.btn-primary:hover { background: #1A1A1A; }
+.btn-primary:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+
+.btn-accent {
+  background: var(--lime);
+  color: var(--ink);
+  box-shadow: var(--shadow-1);
+}
+.btn-accent:hover { box-shadow: var(--shadow-lime); transform: translateY(-1px); }
+.btn-accent:active { transform: translateY(0); box-shadow: var(--shadow-1); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--hairline-strong);
+}
+.btn-ghost:hover { border-color: var(--ink); background: var(--paper-sunk); }
+.dark-section .btn-ghost { color: var(--paper-on-ink); border-color: var(--ink-hairline); }
+.dark-section .btn-ghost:hover { border-color: var(--paper-on-ink); background: rgba(248,248,248,0.06); }
+
+/* ==========================================================================
+   PILLS, CHIPS, TAGS — see design-system/MASTER.md §4.2
+   ========================================================================== */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--hairline);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease;
+}
+.pill:hover { border-color: var(--hairline-strong); background: rgba(10,10,10,0.03); }
+.pill.active {
+  background: var(--ink);
+  color: var(--lime);
+  border-color: var(--ink);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--lime-soft);
+  color: var(--olive);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   ICON BADGE — see design-system/MASTER.md §6
+   ========================================================================== */
+.icon-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: var(--lime-soft);
+  color: var(--olive);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.icon-badge svg { width: 22px; height: 22px; }
+.dark-section .icon-badge {
+  background: rgba(186,235,66,0.15);
+  color: var(--lime);
+}
+
+/* ==========================================================================
+   CARDS — see design-system/MASTER.md §4.3
+   ========================================================================== */
+.card {
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: var(--shadow-1);
+  transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+.card:hover {
+  border-color: var(--hairline-strong);
+  box-shadow: var(--shadow-2);
+  transform: translateY(-2px);
+}
+
+.card-featured {
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.stat-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 0;
+  border-top: 1px solid var(--hairline);
+  min-height: 160px;
+}
+.stat-tile .num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1;
+}
+.stat-tile .label {
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+/* ==========================================================================
+   FORM INPUTS — see design-system/MASTER.md §4.4
+   ========================================================================== */
+.field-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-2);
+  margin-bottom: 6px;
+  letter-spacing: 0.01em;
+}
+.field-label .req { color: var(--olive); margin-left: 2px; }
+
+.field-input,
+.field-select,
+.field-textarea {
+  width: 100%;
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-family: 'Geist', system-ui, sans-serif;
+  font-size: 16px;
+  color: var(--ink);
+  line-height: 1.5;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.field-textarea { min-height: 140px; resize: vertical; }
+.field-input::placeholder,
+.field-textarea::placeholder { color: var(--ink-3); }
+.field-input:focus,
+.field-select:focus,
+.field-textarea:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 4px var(--lime-soft);
+}
+.field-input.is-error,
+.field-select.is-error,
+.field-textarea.is-error { border-color: var(--status-crit); }
+.field-helper { font-size: 13px; color: var(--ink-3); margin-top: 6px; }
+.field-helper.is-error { color: var(--status-crit); }
+
+/* ==========================================================================
+   LEGACY ALIASES — maps old class names to MASTER equivalents so existing
+   markup keeps working while pages are swept. Remove entries as pages are
+   migrated to semantic classes.
+   ========================================================================== */
+.btn-hover-primary { transition: background-color 200ms ease, transform 200ms ease; }
+.btn-hover-primary:hover { background-color: #1A1A1A; }
+.btn-hover-light { transition: background-color 200ms ease; }
+.btn-hover-light:hover { background-color: #E6E6E6; }

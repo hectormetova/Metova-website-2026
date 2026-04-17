@@ -1,4 +1,4 @@
-import puppeteer from '/usr/local/lib/node_modules/puppeteer/lib/esm/puppeteer/puppeteer.js';
+import puppeteer from 'puppeteer';
 import { readdirSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 

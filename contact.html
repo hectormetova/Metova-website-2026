@@ -19,15 +19,14 @@
 
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
+/* Tokens mirrored from design-system/MASTER.md §2. Do not add new colors here — extend MASTER and site.css first. */
 tailwind.config = {
   theme: {
     extend: {
       colors: {
-        lime: '#baeb42',
-        olive: '#6e8f12',
-        paper: '#f8f8f8',
-        ink: '#0a0a0a',
-        darkbg: '#2e2e2e'
+        lime: '#BAEB42', olive: '#6E8F12',
+        paper: '#F8F8F8', 'paper-raised': '#FFFFFF', 'paper-sunk': '#EEEEEE',
+        ink: '#0A0A0A', 'ink-2': '#3A3A3A', 'ink-3': '#6B6B6B'
       },
       fontFamily: { brand: ['"Geist"', 'system-ui', 'sans-serif'] },
       letterSpacing: { hero: '-0.0375em' }
@@ -36,37 +35,17 @@ tailwind.config = {
 }
 </script>
 <style>
-  html, body { font-family: 'Geist', system-ui, sans-serif; background: #f8f8f8; }
+  html, body { font-family: 'Geist', system-ui, sans-serif; background: #F8F8F8; }
   .container-1280 { max-width: 1280px; margin-inline: auto; }
-  .nav-link { transition: color 200ms ease; }
-  .nav-link:hover { color: #baeb42; }
-  .btn-hover-primary { transition: background-color 200ms ease, transform 200ms ease; }
-  .btn-hover-primary:hover { background-color: #1a1a1a; }
-  .btn-hover-light { transition: background-color 200ms ease; }
-  .btn-hover-light:hover { background-color: #e6e6e6; }
+  .nav-link { color: var(--ink-2); transition: color 200ms ease; }
+  .nav-link:hover { color: var(--ink); }
+  /* Quiet lime halo behind the H1, per design-system/pages/contact.md */
   .hero-glow {
     background:
-      radial-gradient(ellipse 600px 500px at 10% 20%, rgba(186,235,66,0.18), transparent 60%),
-      radial-gradient(ellipse 450px 400px at 50% 30%, rgba(186,235,66,0.12), transparent 60%),
-      radial-gradient(ellipse 450px 500px at 85% 20%, rgba(186,235,66,0.18), transparent 60%);
+      radial-gradient(ellipse 520px 440px at 18% 30%, rgba(186,235,66,0.14), transparent 60%),
+      radial-gradient(ellipse 420px 380px at 72% 20%, rgba(186,235,66,0.10), transparent 60%);
     mix-blend-mode: screen;
   }
-  .feature-row {
-    border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; background: rgba(255,255,255,0.03);
-    transition: border-color 200ms ease, background-color 200ms ease;
-  }
-  .feature-row:hover { border-color: rgba(186,235,66,0.4); background: rgba(255,255,255,0.05); }
-  .icon-badge-dark { width: 56px; height: 56px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; background: rgba(186,235,66,0.15); color: #baeb42; flex-shrink: 0; }
-  .form-input, .form-textarea, .form-select {
-    width: 100%; background: white; border: 1px solid rgba(0,0,0,0.12); border-radius: 8px;
-    padding: 14px 16px; font-size: 16px; color: #0a0a0a; font-family: inherit;
-    transition: border-color 200ms ease, box-shadow 200ms ease;
-  }
-  .form-input:focus, .form-textarea:focus, .form-select:focus {
-    outline: none; border-color: #baeb42; box-shadow: 0 0 0 3px rgba(186,235,66,0.15);
-  }
-  .form-textarea { min-height: 110px; resize: vertical; }
-  .form-label { display: block; font-size: 14px; color: rgba(10,10,10,0.7); margin-bottom: 8px; font-weight: 500; }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
@@ -75,13 +54,13 @@ tailwind.config = {
   <!-- NOISE -->
   <div class="noise-layer" aria-hidden="true"></div>
 
-  <!-- NAV -->
+  <!-- NAV (light hero — dark logo, ink links) -->
   <nav data-nav-root class="absolute top-0 left-0 right-0 z-50">
     <div class="container-1280 flex items-center gap-4 sm:gap-8 px-5 md:px-10 py-5">
-      <a href="/index.html" class="flex-1 flex items-center" aria-label="Metova home">
-        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
+      <a href="/" class="flex-1 flex items-center" aria-label="Metova home">
+        <img src="/brand_assets/Metova_Logo_Dark.png" alt="Metova" class="h-7 sm:h-8 w-auto" />
       </a>
-      <ul class="nav-desktop items-center gap-5 text-paper text-base">
+      <ul class="nav-desktop items-center gap-5 text-ink-2 text-base">
         <li><a href="/ai-accelerated-delivery.html" class="nav-link">AI-Accelerated Delivery&trade;</a></li>
         <li><a href="/services.html" class="nav-link">Services</a></li>
         <li><a href="/work.html" class="nav-link">Case studies</a></li>
@@ -89,18 +68,18 @@ tailwind.config = {
         <li><a href="/insights.html" class="nav-link">Insights</a></li>
       </ul>
       <div class="flex-1 flex justify-end items-center gap-2">
-        <span class="nav-desktop text-lime border-b border-lime pb-1 text-[16px] xl:text-[18px]">Schedule a Speed Audit</span>
-        <button type="button" class="hamburger nav-mobile-btn" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
+        <span aria-current="page" class="nav-desktop text-ink-3 text-[14px] tracking-[0.02em]">You're here</span>
+        <button type="button" class="hamburger on-light nav-mobile-btn" aria-label="Open menu" aria-expanded="false" data-mobile-nav-open>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
   </nav>
 
-  <!-- MOBILE MENU -->
+  <!-- MOBILE MENU (dark overlay — independent of page surface) -->
   <div class="mobile-menu" data-mobile-nav aria-hidden="true">
     <div class="mobile-menu-header">
-      <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 w-auto" />
+      <img src="/brand_assets/Metova_Logo_White.png" alt="Metova" class="h-7 w-auto" />
       <button type="button" class="hamburger" aria-label="Close menu" data-mobile-nav-close>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
@@ -114,108 +93,147 @@ tailwind.config = {
     </nav>
   </div>
 
-  <!-- HERO + FORM -->
-  <section aria-label="Request a Speed Audit" class="relative bg-darkbg overflow-hidden">
+  <!-- HERO + FORM (paper surface) -->
+  <section aria-label="Request a Speed Audit" class="relative surface-paper overflow-hidden">
     <div class="hero-glow absolute inset-0 pointer-events-none"></div>
-    <div class="container-1280 relative grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start px-5 md:px-10 pt-32 md:pt-40 pb-16 md:pb-20">
+    <div class="container-1280 relative grid grid-cols-1 lg:grid-cols-[1fr_480px] gap-10 lg:gap-16 items-start px-5 md:px-10 pt-32 md:pt-40 pb-16 md:pb-24">
 
-      <!-- LEFT COLUMN -->
+      <!-- LEFT COLUMN: value props -->
       <div class="flex flex-col gap-8 md:gap-10">
-        <p class="mono-label text-lime reveal reveal-1">// speed_audit / engineering_diagnostic</p>
-        <h1 class="text-paper hero-xl tracking-hero reveal reveal-2">
+        <p class="mono-label text-olive reveal reveal-1">// speed_audit / engineering_diagnostic</p>
+
+        <h1 class="text-ink hero-xl tracking-hero reveal reveal-2" style="font-weight:500;">
           Find out how <span class="italic">fast</span> you could actually ship.
         </h1>
-        <p class="text-paper/70 text-[16px] md:text-[18px] lg:text-[20px] leading-[1.4] max-w-xl reveal reveal-3">
-          Accelerate your roadmap with a clinical evaluation of your delivery pipeline. Our Speed Audit identifies bottlenecks and maps a path to AI-accelerated velocity.
+
+        <p class="text-ink-2 text-[18px] md:text-[20px] leading-[1.625] max-w-[60ch] reveal reveal-3">
+          A clinical evaluation of your delivery pipeline. The Speed Audit identifies bottlenecks and maps a path to AI-accelerated velocity — in 30 minutes, with a Metova Solutions Architect.
         </p>
 
-        <!-- Feature items -->
-        <div class="flex flex-col gap-3">
-          <div class="feature-row p-5 flex items-start gap-6">
-            <span class="icon-badge-dark">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <!-- Feature items — MASTER .card + .icon-badge -->
+        <ul class="flex flex-col gap-4 reveal reveal-4" role="list">
+          <li class="card flex items-start gap-5">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             </span>
             <div>
-              <h3 class="text-paper text-[20px] leading-[1.2] font-medium">Diagnostic Evaluation</h3>
-              <p class="text-paper/60 text-[16px] leading-[1.4] mt-1">Deep-dive into your current tech stack, workflow bottlenecks, and technical debt constraints.</p>
+              <h3 class="text-ink text-[20px] leading-[1.4] font-medium">Diagnostic Evaluation</h3>
+              <p class="text-ink-2 text-[16px] leading-[1.625] mt-1.5 max-w-[60ch]">Deep-dive into your current tech stack, workflow bottlenecks, and technical-debt constraints.</p>
             </div>
-          </div>
-          <div class="feature-row p-5 flex items-start gap-6">
-            <span class="icon-badge-dark">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </li>
+          <li class="card flex items-start gap-5">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             </span>
             <div>
-              <h3 class="text-paper text-[20px] leading-[1.2] font-medium">30-min Engineering Strategy</h3>
-              <p class="text-paper/60 text-[16px] leading-[1.4] mt-1">Direct access to a Metova Solutions Architect to discuss architectural hurdles and AI implementation.</p>
+              <h3 class="text-ink text-[20px] leading-[1.4] font-medium">30-min Engineering Strategy</h3>
+              <p class="text-ink-2 text-[16px] leading-[1.625] mt-1.5 max-w-[60ch]">Direct access to a Metova Solutions Architect to discuss architectural hurdles and AI implementation paths.</p>
             </div>
-          </div>
-        </div>
+          </li>
+          <li class="card flex items-start gap-5">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l3-3 3 3 4-4 4 4 4-4"/><path d="M3 20h18"/></svg>
+            </span>
+            <div>
+              <h3 class="text-ink text-[20px] leading-[1.4] font-medium">Actionable Roadmap</h3>
+              <p class="text-ink-2 text-[16px] leading-[1.625] mt-1.5 max-w-[60ch]">You leave with a written audit report and a prioritized list of acceleration opportunities — yours to use, with or without us.</p>
+            </div>
+          </li>
+        </ul>
 
         <!-- General Inquiry -->
-        <div class="border-t border-paper/15 pt-6 md:pt-8 flex flex-col gap-3">
-          <p class="mono-label text-paper">// general_inquiry</p>
-          <p class="text-paper/60 text-[16px] md:text-[18px] leading-[1.4]">
-            Prefer a conversation? Email us at <a href="mailto:hello@metova.com" class="text-lime hover:underline">hello@metova.com</a> or call <a href="tel:+18885550123" class="text-lime hover:underline">+1 (888) 555-0123</a>.
+        <div class="pt-8 mt-2 border-t border-[color:var(--hairline)] flex flex-col gap-3">
+          <p class="mono-label text-ink-3">// general_inquiry</p>
+          <p class="text-ink-2 text-[16px] md:text-[18px] leading-[1.6] max-w-[60ch]">
+            Prefer a conversation? Email <a href="mailto:hello@metova.com" class="text-olive underline underline-offset-4 decoration-[1.5px] hover:decoration-[var(--olive)]">hello@metova.com</a> or call <a href="tel:+15013863864" class="text-olive underline underline-offset-4 decoration-[1.5px] hover:decoration-[var(--olive)]">+1 501-386-3864</a>.
           </p>
         </div>
       </div>
 
-      <!-- RIGHT COLUMN: FORM -->
-      <div class="bg-paper rounded-2xl shadow-[0_30px_60px_rgba(0,0,0,0.35)] p-6 sm:p-8 md:p-12 flex flex-col gap-6 reveal reveal-4">
-        <form class="flex flex-col gap-6" onsubmit="event.preventDefault();">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+      <!-- RIGHT COLUMN: form card -->
+      <div class="surface-paper-raised rounded-[12px] p-6 sm:p-8 md:p-10 flex flex-col gap-7 reveal reveal-5" style="border:1px solid var(--hairline); box-shadow: var(--shadow-2);">
+        <div class="flex flex-col gap-1.5">
+          <p class="mono-label text-olive">// request_form</p>
+          <h2 class="text-ink text-[24px] md:text-[28px] leading-[1.15] font-medium tracking-[-0.02em]">Start your Speed Audit</h2>
+          <p class="text-ink-3 text-[14px] leading-[1.5] mt-1">Takes ~2 minutes. We reply within one business day.</p>
+        </div>
+
+        <form class="flex flex-col gap-5" onsubmit="event.preventDefault(); this.reset();">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="company" class="form-label">Company Name</label>
-              <input id="company" name="company" type="text" required placeholder="e.g. Acme Corp" class="form-input" />
+              <label for="company" class="field-label">Company<span class="req">*</span></label>
+              <input id="company" name="company" type="text" required placeholder="Acme Corp" class="field-input" autocomplete="organization" />
             </div>
             <div>
-              <label for="name" class="form-label">Name / Title</label>
-              <input id="name" name="name" type="text" required placeholder="Jane Doe, VP Engineering" class="form-input" />
+              <label for="name" class="field-label">Name<span class="req">*</span></label>
+              <input id="name" name="name" type="text" required placeholder="Jane Doe" class="field-input" autocomplete="name" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="email" class="field-label">Work email<span class="req">*</span></label>
+              <input id="email" name="email" type="email" required placeholder="jane@acme.com" class="field-input" autocomplete="email" />
+            </div>
+            <div>
+              <label for="role" class="field-label">Role / title</label>
+              <input id="role" name="role" type="text" placeholder="VP Engineering" class="field-input" autocomplete="organization-title" />
             </div>
           </div>
 
           <div>
-            <label for="challenge" class="form-label">Primary Engineering Challenge</label>
-            <textarea id="challenge" name="challenge" required placeholder="Tell us about your current delivery blockers..." class="form-textarea"></textarea>
+            <label for="challenge" class="field-label">Primary engineering challenge<span class="req">*</span></label>
+            <textarea id="challenge" name="challenge" required placeholder="Tell us about your current delivery blockers..." class="field-textarea"></textarea>
           </div>
 
-          <div>
-            <label for="timeline" class="form-label">Anticipated Timeline</label>
-            <select id="timeline" name="timeline" class="form-select">
-              <option value="immediate">Immediate (Next 30 days)</option>
-              <option value="quarter">This quarter (1–3 months)</option>
-              <option value="half">Next 3–6 months</option>
-              <option value="exploring">Exploring / no set timeline</option>
-            </select>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="timeline" class="field-label">Timeline</label>
+              <select id="timeline" name="timeline" class="field-select">
+                <option value="immediate">Next 30 days</option>
+                <option value="quarter">This quarter (1–3 mo)</option>
+                <option value="half">Next 3–6 months</option>
+                <option value="exploring">Just exploring</option>
+              </select>
+            </div>
+            <div>
+              <label for="budget" class="field-label">Budget range</label>
+              <select id="budget" name="budget" class="field-select">
+                <option value="u25">Under $25k</option>
+                <option value="25-50">$25k – $50k</option>
+                <option value="50-100">$50k – $100k</option>
+                <option value="100-250">$100k – $250k</option>
+                <option value="250+">$250k+</option>
+                <option value="unsure">Not sure yet</option>
+              </select>
+            </div>
           </div>
 
-          <button type="submit" class="btn-hover-primary bg-black text-lime rounded-lg px-6 py-5 text-[16px] font-medium uppercase tracking-[0.15em] cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime flex items-center justify-center gap-3">
-            Generate My Audit Report
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <button type="submit" class="btn btn-accent w-full mt-2">
+            Generate my audit report
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </button>
+
+          <p class="text-ink-3 text-[13px] leading-[1.5]">By submitting, you agree to Metova's <a href="#" class="underline underline-offset-2 hover:text-ink-2">privacy policy</a>. We never share your information.</p>
         </form>
 
-        <!-- Trust Signals -->
-        <div class="pt-6 border-t border-black/10 flex items-center justify-center gap-4">
-          <div class="w-[46px] h-[46px] rounded bg-black/5 flex items-center justify-center">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="#e62415" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <!-- Trust signal -->
+        <div class="pt-5 border-t border-[color:var(--hairline)] flex items-center gap-3">
+          <div class="flex items-center gap-1.5">
+            <span class="text-ink text-[15px] font-medium">4.8</span>
+            <span class="text-ink-3 text-[15px]">/ 5</span>
+            <span class="text-[#E62415] text-[14px] ml-1" aria-label="5 out of 5 stars">★★★★★</span>
           </div>
-          <div class="flex flex-col gap-1">
-            <div class="flex items-center gap-2">
-              <span class="text-black text-[16px] font-medium">4.8/5</span>
-              <span class="text-[#e62415] text-[16px]" aria-label="5 out of 5 stars">★★★★★</span>
-            </div>
-            <p class="text-black/50 text-[14px] leading-none">impartial reviews on <span class="text-black">clutch.co</span></p>
-          </div>
+          <p class="text-ink-3 text-[13px] leading-none">impartial reviews on <span class="text-ink">clutch.co</span></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="bg-black">
+  <!-- FOOTER (ink band — MASTER §3) -->
+  <footer class="dark-section">
     <div class="container-1280 flex flex-col gap-10 px-5 md:px-10 pt-16 md:pt-[100px] pb-5">
-      <div class="flex flex-col lg:flex-row gap-10 md:gap-16 pb-10 border-b border-white/10">
+      <div class="flex flex-col lg:flex-row gap-10 md:gap-16 pb-10" style="border-bottom:1px solid var(--ink-hairline);">
         <div class="flex-1 flex flex-col gap-6 md:gap-8">
           <p class="text-paper/60 text-[17px] md:text-[20px] leading-[1.3]">AI-Accelerated Engineering for companies that won't wait quarters to see results.</p>
           <p class="mono text-lime text-[14px]">&copy; 2027 METOVA</p>
@@ -229,14 +247,14 @@ tailwind.config = {
         </div>
         <div class="flex flex-col gap-4 md:gap-6 text-paper text-[16px] md:text-[18px]">
           <p class="font-bold leading-none">Case studies</p>
-          <a href="/work.html" class="nav-link leading-none">{Case 1}</a>
-          <a href="/work.html" class="nav-link leading-none">{Case 2}</a>
-          <a href="/work.html" class="nav-link leading-none">{Case 3}</a>
-          <a href="/work.html" class="nav-link leading-none">{Case 4}</a>
+          <a href="/work.html" class="nav-link leading-none">FitOn</a>
+          <a href="/work.html" class="nav-link leading-none">MyBambu</a>
+          <a href="/work.html" class="nav-link leading-none">TNAA</a>
+          <a href="/work.html" class="nav-link leading-none">Barwis</a>
         </div>
       </div>
       <div class="flex flex-col lg:flex-row gap-4 md:gap-8 items-start lg:items-center justify-between pb-10">
-        <img src="brand_assets/Metova_Logo_White.png" alt="Metova" class="h-5 w-auto" />
+        <img src="/brand_assets/Metova_Logo_White.png" alt="Metova" class="h-5 w-auto" />
         <p class="mono text-paper/25 text-[12px] tracking-[0.1em] uppercase leading-none">&copy; 2027 Metova. All rights reserved.</p>
       </div>
     </div>

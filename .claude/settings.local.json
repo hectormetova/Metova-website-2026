@@ -26,7 +26,19 @@
       "Read(//private/tmp/anthropic-skills/skills/pdf/**)",
       "Bash(mkdir -p ~/.claude/skills)",
       "Bash(cp -r /tmp/anthropic-skills/skills/* ~/.claude/skills/)",
-      "Read(//Users/hectormarin/.claude/**)"
+      "Read(//Users/hectormarin/.claude/**)",
+      "Bash(python3 .claude/skills/ui-ux-pro-max/scripts/search.py \"enterprise tech agency digital transformation cybersecurity IoT cloud AI professional editorial light\" --design-system -p \"Metova 2026\")",
+      "Bash(node screenshot.mjs http://localhost:3000/contact contact-v2)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(open \"/Users/hectormarin/.claude/skills/theme-factory/theme-showcase.pdf\")",
+      "Bash(node screenshot.mjs http://localhost:3000/index.html faq-light)",
+      "Bash(node screenshot.mjs http://localhost:3000/services.html services-light)",
+      "Bash(node screenshot.mjs http://localhost:3000/work.html work-light)",
+      "mcp__figma__whoami",
+      "mcp__figma__generate_figma_design",
+      "Bash(open \"http://localhost:3000/index.html#figmacapture=98b234f7-7c6f-4fcc-a641-46f566a4dcf4&figmaendpoint=https%3A%2F%2Fmcp.figma.com%2Fmcp%2Fcapture%2F98b234f7-7c6f-4fcc-a641-46f566a4dcf4%2Fsubmit&figmadelay=1500\")",
+      "Bash(open \"http://localhost:3000/services.html#figmacapture=5abdb143-26ea-485b-a311-45f76aed33e1&figmaendpoint=https%3A%2F%2Fmcp.figma.com%2Fmcp%2Fcapture%2F5abdb143-26ea-485b-a311-45f76aed33e1%2Fsubmit&figmadelay=1500\")"
     ]
   }
 }
